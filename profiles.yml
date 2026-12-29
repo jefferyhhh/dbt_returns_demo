@@ -1,0 +1,13 @@
+# dbt-limnos：通过 Arrow Flight SQL 网关连接本地 Limnos
+# token 从环境变量 LIMNOS_TOKEN 读取，不写进文件
+returns_returns:
+  target: lake
+  outputs:
+    lake:
+      type: limnos
+      uri: grpc+tls://localhost:8443
+      token: "{{ env_var('LIMNOS_TOKEN') }}"
+      tls_root_certs: /home/limnos/deploy/compose/ca.pem
+      database: lake
+      schema: returns_demo
+      threads: 2

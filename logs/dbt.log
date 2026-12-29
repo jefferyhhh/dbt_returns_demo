@@ -1,0 +1,2718 @@
+
+
+============================== 08:22:14.999155 | 9bf2ef16-9593-4c1c-ae0d-6c94b2f32896 ==============================
+[0m08:22:14.999155 [info ] [MainThread]: Running with dbt=1.12.8
+[0m08:22:15.005652 [debug] [MainThread]: running dbt with arguments {'send_anonymous_usage_stats': 'False', 'printer_width': '80', 'debug': 'False', 'write_json': 'True', 'no_print': 'None', 'use_colors': 'True', 'quiet': 'False', 'indirect_selection': 'eager', 'log_path': '/demo/logs', 'invocation_command': 'dbt build --profiles-dir /demo --project-dir /demo', 'log_format': 'default', 'maximum_seed_size_mib': '1', 'profiles_dir': '/demo', 'fail_fast': 'False', 'cache_selected_only': 'False', 'static_parser': 'True', 'log_cache_events': 'False', 'empty': 'False', 'hints_enabled': 'True', 'version_check': 'True', 'partial_parse': 'True', 'target_path': 'None', 'use_experimental_parser': 'False', 'warn_error': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'introspect': 'True'}
+[0m08:22:15.380684 [info ] [MainThread]: Registered adapter: limnos=0.1.0
+[0m08:22:15.450465 [debug] [MainThread]: checksum: a9591537a125d2d0d5c6cf0c24469dd373a840d331aef39a1775a440cd62c13c, vars: {}, profile: returns_returns, target: lake, version: 1.12.8
+[0m08:22:15.450937 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m08:22:17.275440 [debug] [MainThread]: Wrote artifact WritableManifest to /demo/target/manifest.json
+[0m08:22:17.277456 [debug] [MainThread]: Wrote artifact SemanticManifest to /demo/target/semantic_manifest.json
+[0m08:22:17.295916 [debug] [MainThread]: Wrote artifact OsiDocument to /demo/target/osi_document.json
+[0m08:22:17.331639 [info ] [MainThread]: Found 8 models, 1 seed, 8 data tests, 4 sources, 517 macros
+[0m08:22:17.334993 [info ] [MainThread]: 
+[0m08:22:17.335438 [info ] [MainThread]: Concurrency: 2 threads (target='lake')
+[0m08:22:17.335747 [info ] [MainThread]: 
+[0m08:22:17.336349 [debug] [MainThread]: Acquiring new limnos connection 'master'
+[0m08:22:17.344567 [debug] [ThreadPool]: Acquiring new limnos connection 'list_lake'
+[0m08:22:17.350779 [debug] [ThreadPool]: Acquiring new limnos connection 'list_lake'
+[0m08:22:17.392689 [debug] [ThreadPool]: Using limnos connection "list_lake"
+[0m08:22:17.393044 [debug] [ThreadPool]: Using limnos connection "list_lake"
+[0m08:22:17.393374 [debug] [ThreadPool]: On list_lake: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "list_lake"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"lake"'
+    
+  
+  
+[0m08:22:17.393643 [debug] [ThreadPool]: On list_lake: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "list_lake"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"lake"'
+    
+  
+  
+[0m08:22:17.393867 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m08:22:17.394070 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m08:22:17.473965 [debug] [ThreadPool]: SQL status: OK in 0.080 seconds
+[0m08:22:17.478480 [debug] [ThreadPool]: On list_lake: Close
+[0m08:22:17.482267 [debug] [ThreadPool]: Using limnos connection "list_lake"
+[0m08:22:17.482645 [debug] [ThreadPool]: On list_lake: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "list_lake"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"lake"'
+    
+  
+  
+[0m08:22:17.482835 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m08:22:17.505709 [debug] [ThreadPool]: SQL status: OK in 0.023 seconds
+[0m08:22:17.507221 [debug] [ThreadPool]: SQL status: OK in 0.113 seconds
+[0m08:22:17.510242 [debug] [ThreadPool]: On list_lake: Close
+[0m08:22:17.510715 [debug] [ThreadPool]: On list_lake: Close
+[0m08:22:17.514301 [debug] [ThreadPool]: Using limnos connection "list_lake"
+[0m08:22:17.514839 [debug] [ThreadPool]: On list_lake: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "list_lake"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"lake"'
+    
+  
+  
+[0m08:22:17.515074 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m08:22:17.536546 [debug] [ThreadPool]: SQL status: OK in 0.021 seconds
+[0m08:22:17.540449 [debug] [ThreadPool]: On list_lake: Close
+[0m08:22:17.543467 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_lake, now create_lake_returns_demo_intermediate)
+[0m08:22:17.543909 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_lake, now create_lake_returns_demo_staging)
+[0m08:22:17.544376 [debug] [ThreadPool]: Creating schema "database: "lake"
+schema: "returns_demo_intermediate"
+"
+[0m08:22:17.544786 [debug] [ThreadPool]: Creating schema "database: "lake"
+schema: "returns_demo_staging"
+"
+[0m08:22:17.551942 [debug] [ThreadPool]: Using limnos connection "create_lake_returns_demo_intermediate"
+[0m08:22:17.553258 [debug] [ThreadPool]: Using limnos connection "create_lake_returns_demo_staging"
+[0m08:22:17.553574 [debug] [ThreadPool]: On create_lake_returns_demo_intermediate: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "create_lake_returns_demo_intermediate"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='lake'
+        and type != 'duckdb'
+    
+  
+[0m08:22:17.553855 [debug] [ThreadPool]: On create_lake_returns_demo_staging: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "create_lake_returns_demo_staging"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='lake'
+        and type != 'duckdb'
+    
+  
+[0m08:22:17.554075 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m08:22:17.554271 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m08:22:17.575013 [debug] [ThreadPool]: SQL status: OK in 0.021 seconds
+[0m08:22:17.579032 [debug] [ThreadPool]: Using limnos connection "create_lake_returns_demo_intermediate"
+[0m08:22:17.579381 [debug] [ThreadPool]: On create_lake_returns_demo_intermediate: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "create_lake_returns_demo_intermediate"} */
+BEGIN
+[0m08:22:17.581040 [debug] [ThreadPool]: SQL status: OK in 0.027 seconds
+[0m08:22:17.584181 [debug] [ThreadPool]: Using limnos connection "create_lake_returns_demo_staging"
+[0m08:22:17.584498 [debug] [ThreadPool]: On create_lake_returns_demo_staging: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "create_lake_returns_demo_staging"} */
+BEGIN
+[0m08:22:17.643289 [debug] [ThreadPool]: SQL status: OK in 0.063 seconds
+[0m08:22:17.645438 [debug] [ThreadPool]: Using limnos connection "create_lake_returns_demo_intermediate"
+[0m08:22:17.645715 [debug] [ThreadPool]: On create_lake_returns_demo_intermediate: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "create_lake_returns_demo_intermediate"} */
+
+    
+    
+        
+        
+            create schema if not exists "lake"."returns_demo_intermediate"
+        
+    
+[0m08:22:17.648726 [debug] [ThreadPool]: SQL status: OK in 0.064 seconds
+[0m08:22:17.651183 [debug] [ThreadPool]: Using limnos connection "create_lake_returns_demo_staging"
+[0m08:22:17.651495 [debug] [ThreadPool]: On create_lake_returns_demo_staging: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "create_lake_returns_demo_staging"} */
+
+    
+    
+        
+        
+            create schema if not exists "lake"."returns_demo_staging"
+        
+    
+[0m08:22:17.713261 [debug] [ThreadPool]: SQL status: OK in 0.067 seconds
+[0m08:22:17.713659 [debug] [ThreadPool]: SQL status: OK in 0.062 seconds
+[0m08:22:17.717118 [debug] [ThreadPool]: On create_lake_returns_demo_intermediate: COMMIT
+[0m08:22:17.717669 [debug] [ThreadPool]: On create_lake_returns_demo_staging: COMMIT
+[0m08:22:17.718117 [debug] [ThreadPool]: Using limnos connection "create_lake_returns_demo_intermediate"
+[0m08:22:17.718462 [debug] [ThreadPool]: Using limnos connection "create_lake_returns_demo_staging"
+[0m08:22:17.718795 [debug] [ThreadPool]: On create_lake_returns_demo_intermediate: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "create_lake_returns_demo_intermediate"} */
+COMMIT
+[0m08:22:17.719113 [debug] [ThreadPool]: On create_lake_returns_demo_staging: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "create_lake_returns_demo_staging"} */
+COMMIT
+[0m08:22:17.802002 [debug] [ThreadPool]: SQL status: OK in 0.083 seconds
+[0m08:22:17.804260 [debug] [ThreadPool]: On create_lake_returns_demo_intermediate: Close
+[0m08:22:17.807152 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_lake_returns_demo_intermediate, now create_lake_returns_demo_marts)
+[0m08:22:17.807632 [debug] [ThreadPool]: Creating schema "database: "lake"
+schema: "returns_demo_marts"
+"
+[0m08:22:17.808743 [debug] [ThreadPool]: Using limnos connection "create_lake_returns_demo_marts"
+[0m08:22:17.809143 [debug] [ThreadPool]: On create_lake_returns_demo_marts: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "create_lake_returns_demo_marts"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='lake'
+        and type != 'duckdb'
+    
+  
+[0m08:22:17.809329 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m08:22:17.828185 [debug] [ThreadPool]: SQL status: OK in 0.019 seconds
+[0m08:22:17.831349 [debug] [ThreadPool]: Using limnos connection "create_lake_returns_demo_marts"
+[0m08:22:17.831604 [debug] [ThreadPool]: On create_lake_returns_demo_marts: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "create_lake_returns_demo_marts"} */
+BEGIN
+[0m08:22:17.861462 [debug] [ThreadPool]: SQL status: OK in 0.142 seconds
+[0m08:22:17.863824 [debug] [ThreadPool]: On create_lake_returns_demo_staging: Close
+[0m08:22:17.866902 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_lake_returns_demo_staging, now create_lake_returns_demo_seeds)
+[0m08:22:17.867714 [debug] [ThreadPool]: Creating schema "database: "lake"
+schema: "returns_demo_seeds"
+"
+[0m08:22:17.868785 [debug] [ThreadPool]: Using limnos connection "create_lake_returns_demo_seeds"
+[0m08:22:17.869009 [debug] [ThreadPool]: On create_lake_returns_demo_seeds: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "create_lake_returns_demo_seeds"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='lake'
+        and type != 'duckdb'
+    
+  
+[0m08:22:17.869188 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m08:22:17.887223 [debug] [ThreadPool]: SQL status: OK in 0.018 seconds
+[0m08:22:17.891147 [debug] [ThreadPool]: Using limnos connection "create_lake_returns_demo_seeds"
+[0m08:22:17.891471 [debug] [ThreadPool]: On create_lake_returns_demo_seeds: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "create_lake_returns_demo_seeds"} */
+BEGIN
+[0m08:22:17.894986 [debug] [ThreadPool]: SQL status: OK in 0.063 seconds
+[0m08:22:17.897772 [debug] [ThreadPool]: Using limnos connection "create_lake_returns_demo_marts"
+[0m08:22:17.898074 [debug] [ThreadPool]: On create_lake_returns_demo_marts: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "create_lake_returns_demo_marts"} */
+
+    
+    
+        
+        
+            create schema if not exists "lake"."returns_demo_marts"
+        
+    
+[0m08:22:17.954520 [debug] [ThreadPool]: SQL status: OK in 0.063 seconds
+[0m08:22:17.957580 [debug] [ThreadPool]: Using limnos connection "create_lake_returns_demo_seeds"
+[0m08:22:17.957997 [debug] [ThreadPool]: On create_lake_returns_demo_seeds: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "create_lake_returns_demo_seeds"} */
+
+    
+    
+        
+        
+            create schema if not exists "lake"."returns_demo_seeds"
+        
+    
+[0m08:22:17.989888 [debug] [ThreadPool]: SQL status: OK in 0.092 seconds
+[0m08:22:17.992559 [debug] [ThreadPool]: On create_lake_returns_demo_marts: COMMIT
+[0m08:22:17.992839 [debug] [ThreadPool]: Using limnos connection "create_lake_returns_demo_marts"
+[0m08:22:17.993033 [debug] [ThreadPool]: On create_lake_returns_demo_marts: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "create_lake_returns_demo_marts"} */
+COMMIT
+[0m08:22:18.057108 [debug] [ThreadPool]: SQL status: OK in 0.064 seconds
+[0m08:22:18.059954 [debug] [ThreadPool]: On create_lake_returns_demo_marts: Close
+[0m08:22:18.067886 [debug] [ThreadPool]: SQL status: OK in 0.110 seconds
+[0m08:22:18.070480 [debug] [ThreadPool]: On create_lake_returns_demo_seeds: COMMIT
+[0m08:22:18.070759 [debug] [ThreadPool]: Using limnos connection "create_lake_returns_demo_seeds"
+[0m08:22:18.070931 [debug] [ThreadPool]: On create_lake_returns_demo_seeds: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "create_lake_returns_demo_seeds"} */
+COMMIT
+[0m08:22:18.232337 [debug] [ThreadPool]: SQL status: OK in 0.161 seconds
+[0m08:22:18.234577 [debug] [ThreadPool]: On create_lake_returns_demo_seeds: Close
+[0m08:22:18.239024 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_lake_returns_demo_seeds, now list_lake_returns_demo_intermediate)
+[0m08:22:18.243536 [debug] [ThreadPool]: Using limnos connection "list_lake_returns_demo_intermediate"
+[0m08:22:18.244023 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_lake_returns_demo_marts, now list_lake_returns_demo_staging)
+[0m08:22:18.244404 [debug] [ThreadPool]: On list_lake_returns_demo_intermediate: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "list_lake_returns_demo_intermediate"} */
+BEGIN
+[0m08:22:18.245515 [debug] [ThreadPool]: Using limnos connection "list_lake_returns_demo_staging"
+[0m08:22:18.245791 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m08:22:18.246010 [debug] [ThreadPool]: On list_lake_returns_demo_staging: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "list_lake_returns_demo_staging"} */
+BEGIN
+[0m08:22:18.246328 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m08:22:18.315269 [debug] [ThreadPool]: SQL status: OK in 0.069 seconds
+[0m08:22:18.318095 [debug] [ThreadPool]: Using limnos connection "list_lake_returns_demo_intermediate"
+[0m08:22:18.318542 [debug] [ThreadPool]: On list_lake_returns_demo_intermediate: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "list_lake_returns_demo_intermediate"} */
+select
+      'lake' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'returns_demo_intermediate'
+    and lower(table_catalog) = 'lake'
+  
+[0m08:22:18.321368 [debug] [ThreadPool]: SQL status: OK in 0.075 seconds
+[0m08:22:18.323910 [debug] [ThreadPool]: Using limnos connection "list_lake_returns_demo_staging"
+[0m08:22:18.324445 [debug] [ThreadPool]: On list_lake_returns_demo_staging: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "list_lake_returns_demo_staging"} */
+select
+      'lake' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'returns_demo_staging'
+    and lower(table_catalog) = 'lake'
+  
+[0m08:22:18.364220 [debug] [ThreadPool]: SQL status: OK in 0.045 seconds
+[0m08:22:18.368255 [debug] [ThreadPool]: On list_lake_returns_demo_intermediate: ROLLBACK
+[0m08:22:18.387379 [debug] [ThreadPool]: SQL status: OK in 0.063 seconds
+[0m08:22:18.391232 [debug] [ThreadPool]: On list_lake_returns_demo_staging: ROLLBACK
+[0m08:22:18.433506 [debug] [ThreadPool]: On list_lake_returns_demo_intermediate: Close
+[0m08:22:18.436670 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_lake_returns_demo_intermediate, now list_lake_returns_demo_marts)
+[0m08:22:18.438176 [debug] [ThreadPool]: Using limnos connection "list_lake_returns_demo_marts"
+[0m08:22:18.438478 [debug] [ThreadPool]: On list_lake_returns_demo_marts: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "list_lake_returns_demo_marts"} */
+BEGIN
+[0m08:22:18.438700 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m08:22:18.454516 [debug] [ThreadPool]: On list_lake_returns_demo_staging: Close
+[0m08:22:18.457456 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_lake_returns_demo_staging, now list_lake_returns_demo_seeds)
+[0m08:22:18.458573 [debug] [ThreadPool]: Using limnos connection "list_lake_returns_demo_seeds"
+[0m08:22:18.458824 [debug] [ThreadPool]: On list_lake_returns_demo_seeds: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "list_lake_returns_demo_seeds"} */
+BEGIN
+[0m08:22:18.458988 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m08:22:18.507142 [debug] [ThreadPool]: SQL status: OK in 0.068 seconds
+[0m08:22:18.509673 [debug] [ThreadPool]: Using limnos connection "list_lake_returns_demo_marts"
+[0m08:22:18.510012 [debug] [ThreadPool]: On list_lake_returns_demo_marts: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "list_lake_returns_demo_marts"} */
+select
+      'lake' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'returns_demo_marts'
+    and lower(table_catalog) = 'lake'
+  
+[0m08:22:18.525723 [debug] [ThreadPool]: SQL status: OK in 0.015 seconds
+[0m08:22:18.527262 [debug] [ThreadPool]: SQL status: OK in 0.068 seconds
+[0m08:22:18.529706 [debug] [ThreadPool]: Using limnos connection "list_lake_returns_demo_seeds"
+[0m08:22:18.530115 [debug] [ThreadPool]: On list_lake_returns_demo_seeds: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "list_lake_returns_demo_seeds"} */
+select
+      'lake' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'returns_demo_seeds'
+    and lower(table_catalog) = 'lake'
+  
+[0m08:22:18.530475 [debug] [ThreadPool]: On list_lake_returns_demo_marts: ROLLBACK
+[0m08:22:18.546460 [debug] [ThreadPool]: SQL status: OK in 0.016 seconds
+[0m08:22:18.549988 [debug] [ThreadPool]: On list_lake_returns_demo_seeds: ROLLBACK
+[0m08:22:18.594710 [debug] [ThreadPool]: On list_lake_returns_demo_marts: Close
+[0m08:22:18.613102 [debug] [ThreadPool]: On list_lake_returns_demo_seeds: Close
+[0m08:22:18.616019 [debug] [MainThread]: Using limnos connection "master"
+[0m08:22:18.616739 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "master"} */
+BEGIN
+[0m08:22:18.617008 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m08:22:18.686601 [debug] [MainThread]: SQL status: OK in 0.069 seconds
+[0m08:22:18.689287 [debug] [MainThread]: On master: COMMIT
+[0m08:22:18.689620 [debug] [MainThread]: Using limnos connection "master"
+[0m08:22:18.689794 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "master"} */
+COMMIT
+[0m08:22:18.751051 [debug] [MainThread]: SQL status: OK in 0.061 seconds
+[0m08:22:18.753303 [debug] [MainThread]: On master: Close
+[0m08:22:18.761180 [debug] [Thread-1 (]: Began running node model.returns_returns.stg_day_sales
+[0m08:22:18.761655 [info ] [Thread-1 (]: 1 of 17 START sql view model returns_demo_staging.stg_day_sales ................ [RUN]
+[0m08:22:18.762092 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_lake_returns_demo_marts, now model.returns_returns.stg_day_sales)
+[0m08:22:18.762345 [debug] [Thread-1 (]: Began compiling node model.returns_returns.stg_day_sales
+[0m08:22:18.767811 [debug] [Thread-2 (]: Began running node model.returns_returns.stg_return_report
+[0m08:22:18.768372 [info ] [Thread-2 (]: 2 of 17 START sql view model returns_demo_staging.stg_return_report ............ [RUN]
+[0m08:22:18.768771 [debug] [Thread-1 (]: Writing injected SQL for node "model.returns_returns.stg_day_sales"
+[0m08:22:18.769225 [debug] [Thread-2 (]: Acquiring new limnos connection 'model.returns_returns.stg_return_report'
+[0m08:22:18.769597 [debug] [Thread-2 (]: Began compiling node model.returns_returns.stg_return_report
+[0m08:22:18.771221 [debug] [Thread-2 (]: Writing injected SQL for node "model.returns_returns.stg_return_report"
+[0m08:22:18.772066 [debug] [Thread-1 (]: Began executing node model.returns_returns.stg_day_sales
+[0m08:22:18.772880 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.stg_day_sales"
+[0m08:22:18.773139 [debug] [Thread-1 (]: On model.returns_returns.stg_day_sales: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_day_sales"} */
+select database_name, type from duckdb_databases()
+[0m08:22:18.773352 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m08:22:18.773670 [debug] [Thread-2 (]: Began executing node model.returns_returns.stg_return_report
+[0m08:22:18.793500 [debug] [Thread-1 (]: SQL status: OK in 0.020 seconds
+[0m08:22:18.832519 [debug] [Thread-1 (]: Writing runtime sql for node "model.returns_returns.stg_day_sales"
+[0m08:22:18.834718 [debug] [Thread-2 (]: Writing runtime sql for node "model.returns_returns.stg_return_report"
+[0m08:22:18.835914 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.stg_return_report"
+[0m08:22:18.836300 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.stg_day_sales"
+[0m08:22:18.836712 [debug] [Thread-2 (]: On model.returns_returns.stg_return_report: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_return_report"} */
+BEGIN
+[0m08:22:18.837173 [debug] [Thread-1 (]: On model.returns_returns.stg_day_sales: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_day_sales"} */
+BEGIN
+[0m08:22:18.837616 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m08:22:18.902947 [debug] [Thread-1 (]: SQL status: OK in 0.065 seconds
+[0m08:22:18.905445 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.stg_day_sales"
+[0m08:22:18.905837 [debug] [Thread-1 (]: On model.returns_returns.stg_day_sales: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_day_sales"} */
+
+  
+  create view "lake"."returns_demo_staging"."stg_day_sales__dbt_tmp" as (
+    -- stg_day_sales：日销标准化
+-- 数据源：raw.day_sales_count（由 ingest_mysql.py 构建，已去重 + 派生 style_code）
+-- 款号字段：style_code
+
+with src as (
+    select * from "lake"."raw_returns_demo"."day_sales_count"
+),
+
+renamed as (
+    select
+        cast(src_id             as bigint)   as src_id,
+        cast(src_table          as varchar)  as src_table,
+        cast(sku                as varchar)  as sku,
+        cast(root_sku           as varchar)  as root_sku,
+        cast(new_sku_code       as varchar)  as new_sku_code,
+        cast(purchases_date     as date)    as purchases_date,
+        cast(purchases_number   as varchar)  as purchases_number,
+        cast(purchases_quantity as integer)  as purchases_quantity,
+        cast(return_quantity    as integer)  as return_quantity,
+        cast(style_code         as varchar)  as style_code,
+        cast(size_code          as varchar)  as size_code,
+        cast(color_code         as varchar)  as color_code,
+        cast(fabric_color       as varchar)  as fabric_color,
+        cast(fabric_type        as varchar)  as fabric_type,
+        cast(is_suit            as varchar)  as is_suit,
+        cast(three_class        as varchar)  as three_class,
+        cast(shop_code          as varchar)  as shop_code,
+        cast(deleted            as boolean)  as deleted,
+        cast(last_modified_time as timestamp) as last_modified_time,
+        cast(etl_loaded_at      as timestamp) as etl_loaded_at
+    from src
+)
+
+select * from renamed
+  );
+
+[0m08:22:18.907224 [debug] [Thread-2 (]: SQL status: OK in 0.070 seconds
+[0m08:22:18.910136 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.stg_return_report"
+[0m08:22:18.910566 [debug] [Thread-2 (]: On model.returns_returns.stg_return_report: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_return_report"} */
+
+  
+  create view "lake"."returns_demo_staging"."stg_return_report__dbt_tmp" as (
+    -- stg_return_report：退货明细标准化
+-- 数据源：raw.return_report（由 ingest_mysql.py 构建，已去重 + 派生 style/color/size/three_class）
+-- 款号字段：style（来自 sku_dim 命中或 sku 解析兜底）
+
+with src as (
+    select * from "lake"."raw_returns_demo"."return_report"
+),
+
+renamed as (
+    select
+        cast(src_id              as bigint)   as src_id,
+        cast(src_table           as varchar)  as src_table,
+        cast(return_date         as varchar)  as return_date_str,
+        cast(order_id            as varchar)  as order_id,
+        cast(sku                 as varchar)  as sku,
+        cast(asin                as varchar)  as asin,
+        cast(fnsku               as varchar)  as fnsku,
+        cast(product_name        as varchar)  as product_name,
+        cast(quantity            as integer)  as quantity,
+        cast(fulfillment_center_id as varchar) as fulfillment_center_id,
+        cast(detailed_disposition as varchar) as detailed_disposition,
+        cast(reason              as varchar)  as reason,
+        cast(status              as varchar)  as status,
+        cast(license_plate_number as varchar) as license_plate_number,
+        cast(customer_comments   as varchar) as customer_comments,
+        cast(deal_purchase_date  as date)    as deal_purchase_date,
+        cast(deal_return_date    as date)    as deal_return_date,
+        -- 退货日期：优先 deal_return_date，回退 return_date_str 解析
+        coalesce(cast(deal_return_date as date),
+                 try_cast(return_date as date)) as return_date_dt,
+        cast(shop_code           as varchar)  as shop_code,
+        cast(deleted             as boolean)  as deleted,
+        cast(create_time         as timestamp) as create_time,
+        cast(last_modified_time  as timestamp) as last_modified_time,
+        cast(style               as varchar)  as style,
+        cast(color               as varchar)  as color,
+        cast(size                as varchar)  as size_code,
+        cast(three_class         as varchar)  as three_class,
+        cast(etl_loaded_at       as timestamp) as etl_loaded_at
+    from src
+)
+
+select * from renamed
+  );
+
+[0m08:22:18.973125 [debug] [Thread-1 (]: SQL status: OK in 0.067 seconds
+[0m08:22:18.975276 [debug] [Thread-2 (]: SQL status: OK in 0.064 seconds
+[0m08:22:18.980705 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.stg_day_sales"
+[0m08:22:18.981032 [debug] [Thread-1 (]: On model.returns_returns.stg_day_sales: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_day_sales"} */
+alter view "lake"."returns_demo_staging"."stg_day_sales__dbt_tmp" rename to "stg_day_sales"
+[0m08:22:18.984318 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.stg_return_report"
+[0m08:22:18.984615 [debug] [Thread-2 (]: On model.returns_returns.stg_return_report: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_return_report"} */
+alter view "lake"."returns_demo_staging"."stg_return_report__dbt_tmp" rename to "stg_return_report"
+[0m08:22:19.042840 [debug] [Thread-1 (]: SQL status: OK in 0.061 seconds
+[0m08:22:19.054445 [debug] [Thread-1 (]: On model.returns_returns.stg_day_sales: COMMIT
+[0m08:22:19.054795 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.stg_day_sales"
+[0m08:22:19.055040 [debug] [Thread-1 (]: On model.returns_returns.stg_day_sales: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_day_sales"} */
+COMMIT
+[0m08:22:19.055487 [debug] [Thread-2 (]: SQL status: OK in 0.071 seconds
+[0m08:22:19.059278 [debug] [Thread-2 (]: On model.returns_returns.stg_return_report: COMMIT
+[0m08:22:19.059613 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.stg_return_report"
+[0m08:22:19.059832 [debug] [Thread-2 (]: On model.returns_returns.stg_return_report: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_return_report"} */
+COMMIT
+[0m08:22:19.123250 [debug] [Thread-1 (]: SQL status: OK in 0.068 seconds
+[0m08:22:19.130964 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.stg_day_sales"
+[0m08:22:19.131282 [debug] [Thread-1 (]: On model.returns_returns.stg_day_sales: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_day_sales"} */
+
+      drop view if exists "lake"."returns_demo_staging"."stg_day_sales__dbt_backup"
+    
+[0m08:22:19.215454 [debug] [Thread-2 (]: SQL status: OK in 0.155 seconds
+[0m08:22:19.219790 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.stg_return_report"
+[0m08:22:19.220086 [debug] [Thread-2 (]: On model.returns_returns.stg_return_report: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_return_report"} */
+
+      drop view if exists "lake"."returns_demo_staging"."stg_return_report__dbt_backup"
+    
+[0m08:22:19.225953 [debug] [Thread-1 (]: SQL status: OK in 0.094 seconds
+[0m08:22:19.230745 [debug] [Thread-1 (]: On model.returns_returns.stg_day_sales: Close
+[0m08:22:19.234472 [info ] [Thread-1 (]: 1 of 17 OK created sql view model returns_demo_staging.stg_day_sales ........... [[32mOK[0m in 0.47s]
+[0m08:22:19.234939 [debug] [Thread-1 (]: Finished running node model.returns_returns.stg_day_sales
+[0m08:22:19.235210 [debug] [Thread-1 (]: Began running node model.returns_returns.stg_sku_dim
+[0m08:22:19.235537 [info ] [Thread-1 (]: 3 of 17 START sql view model returns_demo_staging.stg_sku_dim .................. [RUN]
+[0m08:22:19.236280 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.returns_returns.stg_day_sales, now model.returns_returns.stg_sku_dim)
+[0m08:22:19.236755 [debug] [Thread-1 (]: Began compiling node model.returns_returns.stg_sku_dim
+[0m08:22:19.238583 [debug] [Thread-1 (]: Writing injected SQL for node "model.returns_returns.stg_sku_dim"
+[0m08:22:19.239025 [debug] [Thread-1 (]: Began executing node model.returns_returns.stg_sku_dim
+[0m08:22:19.241466 [debug] [Thread-1 (]: Writing runtime sql for node "model.returns_returns.stg_sku_dim"
+[0m08:22:19.241844 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.stg_sku_dim"
+[0m08:22:19.242098 [debug] [Thread-1 (]: On model.returns_returns.stg_sku_dim: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_sku_dim"} */
+BEGIN
+[0m08:22:19.242274 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m08:22:19.311188 [debug] [Thread-1 (]: SQL status: OK in 0.069 seconds
+[0m08:22:19.313467 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.stg_sku_dim"
+[0m08:22:19.313808 [debug] [Thread-1 (]: On model.returns_returns.stg_sku_dim: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_sku_dim"} */
+
+  
+  create view "lake"."returns_demo_staging"."stg_sku_dim__dbt_tmp" as (
+    -- stg_sku_dim：sku 维度标准化（直通，仅 cast）
+-- 数据源：raw.sku_dim（由 ingest_mysql.py 从 day_sales_count 派生，一行一 sku）
+
+with src as (
+    select * from "lake"."raw_returns_demo"."sku_dim"
+),
+
+renamed as (
+    select
+        cast(sku          as varchar) as sku,
+        cast(style_code   as varchar) as style_code,
+        cast(size_code    as varchar) as size_code,
+        cast(color_code   as varchar) as color_code,
+        cast(fabric_color as varchar) as fabric_color,
+        cast(fabric_type  as varchar) as fabric_type,
+        cast(is_suit      as varchar) as is_suit,
+        cast(three_class  as varchar) as three_class,
+        cast(root_sku     as varchar) as root_sku
+    from src
+)
+
+select * from renamed
+  );
+
+[0m08:22:19.330465 [debug] [Thread-2 (]: SQL status: OK in 0.110 seconds
+[0m08:22:19.333969 [debug] [Thread-2 (]: On model.returns_returns.stg_return_report: Close
+[0m08:22:19.336712 [info ] [Thread-2 (]: 2 of 17 OK created sql view model returns_demo_staging.stg_return_report ....... [[32mOK[0m in 0.57s]
+[0m08:22:19.337542 [debug] [Thread-2 (]: Finished running node model.returns_returns.stg_return_report
+[0m08:22:19.337988 [debug] [Thread-2 (]: Began running node model.returns_returns.stg_style_class
+[0m08:22:19.338562 [info ] [Thread-2 (]: 4 of 17 START sql view model returns_demo_staging.stg_style_class .............. [RUN]
+[0m08:22:19.339156 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.returns_returns.stg_return_report, now model.returns_returns.stg_style_class)
+[0m08:22:19.339439 [debug] [Thread-2 (]: Began compiling node model.returns_returns.stg_style_class
+[0m08:22:19.341146 [debug] [Thread-2 (]: Writing injected SQL for node "model.returns_returns.stg_style_class"
+[0m08:22:19.341560 [debug] [Thread-2 (]: Began executing node model.returns_returns.stg_style_class
+[0m08:22:19.343458 [debug] [Thread-2 (]: Writing runtime sql for node "model.returns_returns.stg_style_class"
+[0m08:22:19.343862 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.stg_style_class"
+[0m08:22:19.344077 [debug] [Thread-2 (]: On model.returns_returns.stg_style_class: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_style_class"} */
+BEGIN
+[0m08:22:19.344289 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m08:22:19.413059 [debug] [Thread-1 (]: SQL status: OK in 0.099 seconds
+[0m08:22:19.413503 [debug] [Thread-2 (]: SQL status: OK in 0.069 seconds
+[0m08:22:19.417015 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.stg_style_class"
+[0m08:22:19.419228 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.stg_sku_dim"
+[0m08:22:19.419614 [debug] [Thread-2 (]: On model.returns_returns.stg_style_class: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_style_class"} */
+
+  
+  create view "lake"."returns_demo_staging"."stg_style_class__dbt_tmp" as (
+    -- stg_style_class：款号维度标准化（直通，仅 cast）
+-- 数据源：raw.style_class（由 ingest_mysql.py 从 biz_style_class 去重构建）
+
+with src as (
+    select * from "lake"."raw_returns_demo"."style_class"
+),
+
+renamed as (
+    select
+        cast(style_code as varchar) as style_code,
+        cast(is_do_good as varchar) as is_do_good
+    from src
+)
+
+select * from renamed
+  );
+
+[0m08:22:19.420044 [debug] [Thread-1 (]: On model.returns_returns.stg_sku_dim: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_sku_dim"} */
+alter view "lake"."returns_demo_staging"."stg_sku_dim__dbt_tmp" rename to "stg_sku_dim"
+[0m08:22:19.483034 [debug] [Thread-1 (]: SQL status: OK in 0.062 seconds
+[0m08:22:19.485260 [debug] [Thread-2 (]: SQL status: OK in 0.065 seconds
+[0m08:22:19.487164 [debug] [Thread-1 (]: On model.returns_returns.stg_sku_dim: COMMIT
+[0m08:22:19.487586 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.stg_sku_dim"
+[0m08:22:19.487905 [debug] [Thread-1 (]: On model.returns_returns.stg_sku_dim: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_sku_dim"} */
+COMMIT
+[0m08:22:19.491136 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.stg_style_class"
+[0m08:22:19.491470 [debug] [Thread-2 (]: On model.returns_returns.stg_style_class: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_style_class"} */
+alter view "lake"."returns_demo_staging"."stg_style_class__dbt_tmp" rename to "stg_style_class"
+[0m08:22:19.553505 [debug] [Thread-2 (]: SQL status: OK in 0.062 seconds
+[0m08:22:19.556752 [debug] [Thread-2 (]: On model.returns_returns.stg_style_class: COMMIT
+[0m08:22:19.557181 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.stg_style_class"
+[0m08:22:19.557547 [debug] [Thread-2 (]: On model.returns_returns.stg_style_class: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_style_class"} */
+COMMIT
+[0m08:22:19.563576 [debug] [Thread-1 (]: SQL status: OK in 0.075 seconds
+[0m08:22:19.568876 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.stg_sku_dim"
+[0m08:22:19.569160 [debug] [Thread-1 (]: On model.returns_returns.stg_sku_dim: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_sku_dim"} */
+
+      drop view if exists "lake"."returns_demo_staging"."stg_sku_dim__dbt_backup"
+    
+[0m08:22:19.669187 [debug] [Thread-1 (]: SQL status: OK in 0.100 seconds
+[0m08:22:19.673050 [debug] [Thread-1 (]: On model.returns_returns.stg_sku_dim: Close
+[0m08:22:19.675964 [info ] [Thread-1 (]: 3 of 17 OK created sql view model returns_demo_staging.stg_sku_dim ............. [[32mOK[0m in 0.44s]
+[0m08:22:19.676641 [debug] [Thread-1 (]: Finished running node model.returns_returns.stg_sku_dim
+[0m08:22:19.677069 [debug] [Thread-1 (]: Began running node seed.returns_returns.style_revision
+[0m08:22:19.677508 [info ] [Thread-1 (]: 5 of 17 START seed file returns_demo_seeds.style_revision ...................... [RUN]
+[0m08:22:19.678193 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.returns_returns.stg_sku_dim, now seed.returns_returns.style_revision)
+[0m08:22:19.678519 [debug] [Thread-1 (]: Began compiling node seed.returns_returns.style_revision
+[0m08:22:19.678793 [debug] [Thread-1 (]: Began executing node seed.returns_returns.style_revision
+[0m08:22:19.698364 [debug] [Thread-1 (]: Using limnos connection "seed.returns_returns.style_revision"
+[0m08:22:19.698721 [debug] [Thread-1 (]: On seed.returns_returns.style_revision: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "seed.returns_returns.style_revision"} */
+BEGIN
+[0m08:22:19.698925 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m08:22:19.724982 [debug] [Thread-2 (]: SQL status: OK in 0.167 seconds
+[0m08:22:19.730610 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.stg_style_class"
+[0m08:22:19.730884 [debug] [Thread-2 (]: On model.returns_returns.stg_style_class: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_style_class"} */
+
+      drop view if exists "lake"."returns_demo_staging"."stg_style_class__dbt_backup"
+    
+[0m08:22:19.773071 [debug] [Thread-1 (]: SQL status: OK in 0.074 seconds
+[0m08:22:19.775598 [debug] [Thread-1 (]: Using limnos connection "seed.returns_returns.style_revision"
+[0m08:22:19.775914 [debug] [Thread-1 (]: On seed.returns_returns.style_revision: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "seed.returns_returns.style_revision"} */
+
+    create table "lake"."returns_demo_seeds"."style_revision" (style_code text,revision_date date,revision_action text)
+  
+[0m08:22:19.841746 [debug] [Thread-2 (]: SQL status: OK in 0.111 seconds
+[0m08:22:19.845062 [debug] [Thread-2 (]: On model.returns_returns.stg_style_class: Close
+[0m08:22:19.848661 [info ] [Thread-2 (]: 4 of 17 OK created sql view model returns_demo_staging.stg_style_class ......... [[32mOK[0m in 0.51s]
+[0m08:22:19.849287 [debug] [Thread-2 (]: Finished running node model.returns_returns.stg_style_class
+[0m08:22:19.849736 [debug] [Thread-2 (]: Began running node test.returns_returns.not_null_stg_day_sales_purchases_date.c7e483497c
+[0m08:22:19.850152 [info ] [Thread-2 (]: 6 of 17 START test not_null_stg_day_sales_purchases_date ....................... [RUN]
+[0m08:22:19.850761 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.returns_returns.stg_style_class, now test.returns_returns.not_null_stg_day_sales_purchases_date.c7e483497c)
+[0m08:22:19.851104 [debug] [Thread-2 (]: Began compiling node test.returns_returns.not_null_stg_day_sales_purchases_date.c7e483497c
+[0m08:22:19.864108 [debug] [Thread-2 (]: Writing injected SQL for node "test.returns_returns.not_null_stg_day_sales_purchases_date.c7e483497c"
+[0m08:22:19.864761 [debug] [Thread-2 (]: Began executing node test.returns_returns.not_null_stg_day_sales_purchases_date.c7e483497c
+[0m08:22:19.876179 [debug] [Thread-1 (]: SQL status: OK in 0.100 seconds
+[0m08:22:19.879731 [debug] [Thread-2 (]: Writing runtime sql for node "test.returns_returns.not_null_stg_day_sales_purchases_date.c7e483497c"
+[0m08:22:19.881076 [debug] [Thread-2 (]: Using limnos connection "test.returns_returns.not_null_stg_day_sales_purchases_date.c7e483497c"
+[0m08:22:19.881725 [debug] [Thread-2 (]: On test.returns_returns.not_null_stg_day_sales_purchases_date.c7e483497c: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "test.returns_returns.not_null_stg_day_sales_purchases_date.c7e483497c"} */
+BEGIN
+[0m08:22:19.881990 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m08:22:19.951167 [debug] [Thread-1 (]: Using limnos connection "seed.returns_returns.style_revision"
+[0m08:22:19.951526 [debug] [Thread-1 (]: On seed.returns_returns.style_revision: 
+          insert into "lake"."returns_demo_seeds"."style_revision" (style_code, revision_date, revision_action) values
+          (?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?...
+[0m08:22:19.961492 [debug] [Thread-2 (]: SQL status: OK in 0.079 seconds
+[0m08:22:19.963551 [debug] [Thread-2 (]: Using limnos connection "test.returns_returns.not_null_stg_day_sales_purchases_date.c7e483497c"
+[0m08:22:19.963836 [debug] [Thread-2 (]: On test.returns_returns.not_null_stg_day_sales_purchases_date.c7e483497c: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "test.returns_returns.not_null_stg_day_sales_purchases_date.c7e483497c"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select purchases_date
+from "lake"."returns_demo_staging"."stg_day_sales"
+where purchases_date is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m08:22:19.992984 [debug] [Thread-2 (]: SQL status: OK in 0.029 seconds
+[0m08:22:19.999050 [debug] [Thread-2 (]: On test.returns_returns.not_null_stg_day_sales_purchases_date.c7e483497c: ROLLBACK
+[0m08:22:20.057799 [debug] [Thread-1 (]: SQL status: OK in 0.106 seconds
+[0m08:22:20.066350 [debug] [Thread-1 (]: Writing runtime SQL for node "seed.returns_returns.style_revision"
+[0m08:22:20.071634 [debug] [Thread-1 (]: On seed.returns_returns.style_revision: COMMIT
+[0m08:22:20.071972 [debug] [Thread-1 (]: Using limnos connection "seed.returns_returns.style_revision"
+[0m08:22:20.072245 [debug] [Thread-1 (]: On seed.returns_returns.style_revision: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "seed.returns_returns.style_revision"} */
+COMMIT
+[0m08:22:20.074233 [debug] [Thread-2 (]: On test.returns_returns.not_null_stg_day_sales_purchases_date.c7e483497c: Close
+[0m08:22:20.077303 [info ] [Thread-2 (]: 6 of 17 PASS not_null_stg_day_sales_purchases_date ............................. [[32mPASS[0m in 0.23s]
+[0m08:22:20.078060 [debug] [Thread-2 (]: Finished running node test.returns_returns.not_null_stg_day_sales_purchases_date.c7e483497c
+[0m08:22:20.078554 [debug] [Thread-2 (]: Began running node test.returns_returns.not_null_stg_day_sales_sku.f608e831f4
+[0m08:22:20.078976 [info ] [Thread-2 (]: 7 of 17 START test not_null_stg_day_sales_sku .................................. [RUN]
+[0m08:22:20.079612 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.returns_returns.not_null_stg_day_sales_purchases_date.c7e483497c, now test.returns_returns.not_null_stg_day_sales_sku.f608e831f4)
+[0m08:22:20.079877 [debug] [Thread-2 (]: Began compiling node test.returns_returns.not_null_stg_day_sales_sku.f608e831f4
+[0m08:22:20.085484 [debug] [Thread-2 (]: Writing injected SQL for node "test.returns_returns.not_null_stg_day_sales_sku.f608e831f4"
+[0m08:22:20.085911 [debug] [Thread-2 (]: Began executing node test.returns_returns.not_null_stg_day_sales_sku.f608e831f4
+[0m08:22:20.087601 [debug] [Thread-2 (]: Writing runtime sql for node "test.returns_returns.not_null_stg_day_sales_sku.f608e831f4"
+[0m08:22:20.088183 [debug] [Thread-2 (]: Using limnos connection "test.returns_returns.not_null_stg_day_sales_sku.f608e831f4"
+[0m08:22:20.088474 [debug] [Thread-2 (]: On test.returns_returns.not_null_stg_day_sales_sku.f608e831f4: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "test.returns_returns.not_null_stg_day_sales_sku.f608e831f4"} */
+BEGIN
+[0m08:22:20.088697 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m08:22:20.139737 [debug] [Thread-1 (]: SQL status: OK in 0.067 seconds
+[0m08:22:20.142654 [debug] [Thread-1 (]: On seed.returns_returns.style_revision: Close
+[0m08:22:20.145367 [info ] [Thread-1 (]: 5 of 17 OK loaded seed file returns_demo_seeds.style_revision .................. [[32mINSERT 138[0m in 0.47s]
+[0m08:22:20.145874 [debug] [Thread-1 (]: Finished running node seed.returns_returns.style_revision
+[0m08:22:20.146150 [debug] [Thread-1 (]: Began running node test.returns_returns.not_null_stg_return_report_order_id.2993049643
+[0m08:22:20.146420 [info ] [Thread-1 (]: 8 of 17 START test not_null_stg_return_report_order_id ......................... [RUN]
+[0m08:22:20.147390 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly seed.returns_returns.style_revision, now test.returns_returns.not_null_stg_return_report_order_id.2993049643)
+[0m08:22:20.147710 [debug] [Thread-1 (]: Began compiling node test.returns_returns.not_null_stg_return_report_order_id.2993049643
+[0m08:22:20.154074 [debug] [Thread-1 (]: Writing injected SQL for node "test.returns_returns.not_null_stg_return_report_order_id.2993049643"
+[0m08:22:20.154514 [debug] [Thread-1 (]: Began executing node test.returns_returns.not_null_stg_return_report_order_id.2993049643
+[0m08:22:20.155826 [debug] [Thread-1 (]: Writing runtime sql for node "test.returns_returns.not_null_stg_return_report_order_id.2993049643"
+[0m08:22:20.156404 [debug] [Thread-1 (]: Using limnos connection "test.returns_returns.not_null_stg_return_report_order_id.2993049643"
+[0m08:22:20.156839 [debug] [Thread-1 (]: On test.returns_returns.not_null_stg_return_report_order_id.2993049643: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "test.returns_returns.not_null_stg_return_report_order_id.2993049643"} */
+BEGIN
+[0m08:22:20.157053 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m08:22:20.160443 [debug] [Thread-2 (]: SQL status: OK in 0.072 seconds
+[0m08:22:20.162695 [debug] [Thread-2 (]: Using limnos connection "test.returns_returns.not_null_stg_day_sales_sku.f608e831f4"
+[0m08:22:20.163074 [debug] [Thread-2 (]: On test.returns_returns.not_null_stg_day_sales_sku.f608e831f4: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "test.returns_returns.not_null_stg_day_sales_sku.f608e831f4"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select sku
+from "lake"."returns_demo_staging"."stg_day_sales"
+where sku is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m08:22:20.227206 [debug] [Thread-1 (]: SQL status: OK in 0.070 seconds
+[0m08:22:20.229985 [debug] [Thread-1 (]: Using limnos connection "test.returns_returns.not_null_stg_return_report_order_id.2993049643"
+[0m08:22:20.230320 [debug] [Thread-1 (]: On test.returns_returns.not_null_stg_return_report_order_id.2993049643: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "test.returns_returns.not_null_stg_return_report_order_id.2993049643"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select order_id
+from "lake"."returns_demo_staging"."stg_return_report"
+where order_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m08:22:20.241982 [debug] [Thread-2 (]: SQL status: OK in 0.079 seconds
+[0m08:22:20.245283 [debug] [Thread-2 (]: On test.returns_returns.not_null_stg_day_sales_sku.f608e831f4: ROLLBACK
+[0m08:22:20.256919 [debug] [Thread-1 (]: SQL status: OK in 0.026 seconds
+[0m08:22:20.260462 [debug] [Thread-1 (]: On test.returns_returns.not_null_stg_return_report_order_id.2993049643: ROLLBACK
+[0m08:22:20.310312 [debug] [Thread-2 (]: On test.returns_returns.not_null_stg_day_sales_sku.f608e831f4: Close
+[0m08:22:20.313157 [info ] [Thread-2 (]: 7 of 17 PASS not_null_stg_day_sales_sku ........................................ [[32mPASS[0m in 0.23s]
+[0m08:22:20.313727 [debug] [Thread-2 (]: Finished running node test.returns_returns.not_null_stg_day_sales_sku.f608e831f4
+[0m08:22:20.314041 [debug] [Thread-2 (]: Began running node test.returns_returns.not_null_stg_return_report_sku.3b1cb9e98e
+[0m08:22:20.314279 [info ] [Thread-2 (]: 9 of 17 START test not_null_stg_return_report_sku .............................. [RUN]
+[0m08:22:20.314789 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.returns_returns.not_null_stg_day_sales_sku.f608e831f4, now test.returns_returns.not_null_stg_return_report_sku.3b1cb9e98e)
+[0m08:22:20.315073 [debug] [Thread-2 (]: Began compiling node test.returns_returns.not_null_stg_return_report_sku.3b1cb9e98e
+[0m08:22:20.323424 [debug] [Thread-2 (]: Writing injected SQL for node "test.returns_returns.not_null_stg_return_report_sku.3b1cb9e98e"
+[0m08:22:20.323928 [debug] [Thread-2 (]: Began executing node test.returns_returns.not_null_stg_return_report_sku.3b1cb9e98e
+[0m08:22:20.325559 [debug] [Thread-2 (]: Writing runtime sql for node "test.returns_returns.not_null_stg_return_report_sku.3b1cb9e98e"
+[0m08:22:20.326011 [debug] [Thread-2 (]: Using limnos connection "test.returns_returns.not_null_stg_return_report_sku.3b1cb9e98e"
+[0m08:22:20.326235 [debug] [Thread-2 (]: On test.returns_returns.not_null_stg_return_report_sku.3b1cb9e98e: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "test.returns_returns.not_null_stg_return_report_sku.3b1cb9e98e"} */
+BEGIN
+[0m08:22:20.326660 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m08:22:20.329725 [debug] [Thread-1 (]: On test.returns_returns.not_null_stg_return_report_order_id.2993049643: Close
+[0m08:22:20.333329 [info ] [Thread-1 (]: 8 of 17 PASS not_null_stg_return_report_order_id ............................... [[32mPASS[0m in 0.19s]
+[0m08:22:20.334058 [debug] [Thread-1 (]: Finished running node test.returns_returns.not_null_stg_return_report_order_id.2993049643
+[0m08:22:20.334509 [debug] [Thread-1 (]: Began running node test.returns_returns.not_null_stg_sku_dim_sku.4e1472bc57
+[0m08:22:20.334901 [info ] [Thread-1 (]: 10 of 17 START test not_null_stg_sku_dim_sku ................................... [RUN]
+[0m08:22:20.335533 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.returns_returns.not_null_stg_return_report_order_id.2993049643, now test.returns_returns.not_null_stg_sku_dim_sku.4e1472bc57)
+[0m08:22:20.335812 [debug] [Thread-1 (]: Began compiling node test.returns_returns.not_null_stg_sku_dim_sku.4e1472bc57
+[0m08:22:20.342122 [debug] [Thread-1 (]: Writing injected SQL for node "test.returns_returns.not_null_stg_sku_dim_sku.4e1472bc57"
+[0m08:22:20.342567 [debug] [Thread-1 (]: Began executing node test.returns_returns.not_null_stg_sku_dim_sku.4e1472bc57
+[0m08:22:20.343895 [debug] [Thread-1 (]: Writing runtime sql for node "test.returns_returns.not_null_stg_sku_dim_sku.4e1472bc57"
+[0m08:22:20.344324 [debug] [Thread-1 (]: Using limnos connection "test.returns_returns.not_null_stg_sku_dim_sku.4e1472bc57"
+[0m08:22:20.344543 [debug] [Thread-1 (]: On test.returns_returns.not_null_stg_sku_dim_sku.4e1472bc57: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "test.returns_returns.not_null_stg_sku_dim_sku.4e1472bc57"} */
+BEGIN
+[0m08:22:20.344715 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m08:22:20.396597 [debug] [Thread-2 (]: SQL status: OK in 0.070 seconds
+[0m08:22:20.399920 [debug] [Thread-2 (]: Using limnos connection "test.returns_returns.not_null_stg_return_report_sku.3b1cb9e98e"
+[0m08:22:20.400309 [debug] [Thread-2 (]: On test.returns_returns.not_null_stg_return_report_sku.3b1cb9e98e: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "test.returns_returns.not_null_stg_return_report_sku.3b1cb9e98e"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select sku
+from "lake"."returns_demo_staging"."stg_return_report"
+where sku is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m08:22:20.412342 [debug] [Thread-1 (]: SQL status: OK in 0.068 seconds
+[0m08:22:20.414662 [debug] [Thread-1 (]: Using limnos connection "test.returns_returns.not_null_stg_sku_dim_sku.4e1472bc57"
+[0m08:22:20.415006 [debug] [Thread-1 (]: On test.returns_returns.not_null_stg_sku_dim_sku.4e1472bc57: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "test.returns_returns.not_null_stg_sku_dim_sku.4e1472bc57"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select sku
+from "lake"."returns_demo_staging"."stg_sku_dim"
+where sku is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m08:22:20.419326 [debug] [Thread-2 (]: SQL status: OK in 0.019 seconds
+[0m08:22:20.422889 [debug] [Thread-2 (]: On test.returns_returns.not_null_stg_return_report_sku.3b1cb9e98e: ROLLBACK
+[0m08:22:20.433427 [debug] [Thread-1 (]: SQL status: OK in 0.018 seconds
+[0m08:22:20.436710 [debug] [Thread-1 (]: On test.returns_returns.not_null_stg_sku_dim_sku.4e1472bc57: ROLLBACK
+[0m08:22:20.487215 [debug] [Thread-2 (]: On test.returns_returns.not_null_stg_return_report_sku.3b1cb9e98e: Close
+[0m08:22:20.489978 [info ] [Thread-2 (]: 9 of 17 PASS not_null_stg_return_report_sku .................................... [[32mPASS[0m in 0.18s]
+[0m08:22:20.490457 [debug] [Thread-2 (]: Finished running node test.returns_returns.not_null_stg_return_report_sku.3b1cb9e98e
+[0m08:22:20.490729 [debug] [Thread-2 (]: Began running node test.returns_returns.unique_stg_sku_dim_sku.0ad7ffd8c4
+[0m08:22:20.490973 [info ] [Thread-2 (]: 11 of 17 START test unique_stg_sku_dim_sku ..................................... [RUN]
+[0m08:22:20.491496 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.returns_returns.not_null_stg_return_report_sku.3b1cb9e98e, now test.returns_returns.unique_stg_sku_dim_sku.0ad7ffd8c4)
+[0m08:22:20.491765 [debug] [Thread-2 (]: Began compiling node test.returns_returns.unique_stg_sku_dim_sku.0ad7ffd8c4
+[0m08:22:20.499961 [debug] [Thread-2 (]: Writing injected SQL for node "test.returns_returns.unique_stg_sku_dim_sku.0ad7ffd8c4"
+[0m08:22:20.500639 [debug] [Thread-2 (]: Began executing node test.returns_returns.unique_stg_sku_dim_sku.0ad7ffd8c4
+[0m08:22:20.502324 [debug] [Thread-2 (]: Writing runtime sql for node "test.returns_returns.unique_stg_sku_dim_sku.0ad7ffd8c4"
+[0m08:22:20.502842 [debug] [Thread-2 (]: Using limnos connection "test.returns_returns.unique_stg_sku_dim_sku.0ad7ffd8c4"
+[0m08:22:20.503085 [debug] [Thread-2 (]: On test.returns_returns.unique_stg_sku_dim_sku.0ad7ffd8c4: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "test.returns_returns.unique_stg_sku_dim_sku.0ad7ffd8c4"} */
+BEGIN
+[0m08:22:20.503269 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m08:22:20.508624 [debug] [Thread-1 (]: On test.returns_returns.not_null_stg_sku_dim_sku.4e1472bc57: Close
+[0m08:22:20.511313 [info ] [Thread-1 (]: 10 of 17 PASS not_null_stg_sku_dim_sku ......................................... [[32mPASS[0m in 0.18s]
+[0m08:22:20.511941 [debug] [Thread-1 (]: Finished running node test.returns_returns.not_null_stg_sku_dim_sku.4e1472bc57
+[0m08:22:20.512292 [debug] [Thread-1 (]: Began running node test.returns_returns.not_null_stg_style_class_style_code.2eb64be757
+[0m08:22:20.512694 [info ] [Thread-1 (]: 12 of 17 START test not_null_stg_style_class_style_code ........................ [RUN]
+[0m08:22:20.513169 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.returns_returns.not_null_stg_sku_dim_sku.4e1472bc57, now test.returns_returns.not_null_stg_style_class_style_code.2eb64be757)
+[0m08:22:20.513442 [debug] [Thread-1 (]: Began compiling node test.returns_returns.not_null_stg_style_class_style_code.2eb64be757
+[0m08:22:20.519583 [debug] [Thread-1 (]: Writing injected SQL for node "test.returns_returns.not_null_stg_style_class_style_code.2eb64be757"
+[0m08:22:20.520067 [debug] [Thread-1 (]: Began executing node test.returns_returns.not_null_stg_style_class_style_code.2eb64be757
+[0m08:22:20.521527 [debug] [Thread-1 (]: Writing runtime sql for node "test.returns_returns.not_null_stg_style_class_style_code.2eb64be757"
+[0m08:22:20.521984 [debug] [Thread-1 (]: Using limnos connection "test.returns_returns.not_null_stg_style_class_style_code.2eb64be757"
+[0m08:22:20.522202 [debug] [Thread-1 (]: On test.returns_returns.not_null_stg_style_class_style_code.2eb64be757: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "test.returns_returns.not_null_stg_style_class_style_code.2eb64be757"} */
+BEGIN
+[0m08:22:20.522402 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m08:22:20.577325 [debug] [Thread-2 (]: SQL status: OK in 0.074 seconds
+[0m08:22:20.581146 [debug] [Thread-2 (]: Using limnos connection "test.returns_returns.unique_stg_sku_dim_sku.0ad7ffd8c4"
+[0m08:22:20.581601 [debug] [Thread-2 (]: On test.returns_returns.unique_stg_sku_dim_sku.0ad7ffd8c4: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "test.returns_returns.unique_stg_sku_dim_sku.0ad7ffd8c4"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    sku as unique_field,
+    count(*) as n_records
+
+from "lake"."returns_demo_staging"."stg_sku_dim"
+where sku is not null
+group by sku
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m08:22:20.592821 [debug] [Thread-1 (]: SQL status: OK in 0.070 seconds
+[0m08:22:20.595621 [debug] [Thread-1 (]: Using limnos connection "test.returns_returns.not_null_stg_style_class_style_code.2eb64be757"
+[0m08:22:20.596172 [debug] [Thread-1 (]: On test.returns_returns.not_null_stg_style_class_style_code.2eb64be757: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "test.returns_returns.not_null_stg_style_class_style_code.2eb64be757"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select style_code
+from "lake"."returns_demo_staging"."stg_style_class"
+where style_code is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m08:22:20.616072 [debug] [Thread-1 (]: SQL status: OK in 0.019 seconds
+[0m08:22:20.616690 [debug] [Thread-2 (]: SQL status: OK in 0.035 seconds
+[0m08:22:20.622029 [debug] [Thread-1 (]: On test.returns_returns.not_null_stg_style_class_style_code.2eb64be757: ROLLBACK
+[0m08:22:20.622645 [debug] [Thread-2 (]: On test.returns_returns.unique_stg_sku_dim_sku.0ad7ffd8c4: ROLLBACK
+[0m08:22:20.686929 [debug] [Thread-2 (]: On test.returns_returns.unique_stg_sku_dim_sku.0ad7ffd8c4: Close
+[0m08:22:20.687440 [debug] [Thread-1 (]: On test.returns_returns.not_null_stg_style_class_style_code.2eb64be757: Close
+[0m08:22:20.690091 [info ] [Thread-2 (]: 11 of 17 PASS unique_stg_sku_dim_sku ........................................... [[32mPASS[0m in 0.20s]
+[0m08:22:20.690798 [debug] [Thread-2 (]: Finished running node test.returns_returns.unique_stg_sku_dim_sku.0ad7ffd8c4
+[0m08:22:20.691181 [debug] [Thread-2 (]: Began running node test.returns_returns.unique_stg_style_class_style_code.da9c68b4e2
+[0m08:22:20.691708 [info ] [Thread-1 (]: 12 of 17 PASS not_null_stg_style_class_style_code .............................. [[32mPASS[0m in 0.18s]
+[0m08:22:20.692479 [debug] [Thread-1 (]: Finished running node test.returns_returns.not_null_stg_style_class_style_code.2eb64be757
+[0m08:22:20.692007 [info ] [Thread-2 (]: 13 of 17 START test unique_stg_style_class_style_code .......................... [RUN]
+[0m08:22:20.692858 [debug] [Thread-1 (]: Began running node model.returns_returns.stg_style_revision
+[0m08:22:20.693201 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.returns_returns.unique_stg_sku_dim_sku.0ad7ffd8c4, now test.returns_returns.unique_stg_style_class_style_code.da9c68b4e2)
+[0m08:22:20.693912 [debug] [Thread-2 (]: Began compiling node test.returns_returns.unique_stg_style_class_style_code.da9c68b4e2
+[0m08:22:20.693655 [info ] [Thread-1 (]: 14 of 17 START sql view model returns_demo_staging.stg_style_revision .......... [RUN]
+[0m08:22:20.700067 [debug] [Thread-2 (]: Writing injected SQL for node "test.returns_returns.unique_stg_style_class_style_code.da9c68b4e2"
+[0m08:22:20.700600 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.returns_returns.not_null_stg_style_class_style_code.2eb64be757, now model.returns_returns.stg_style_revision)
+[0m08:22:20.701043 [debug] [Thread-1 (]: Began compiling node model.returns_returns.stg_style_revision
+[0m08:22:20.702424 [debug] [Thread-1 (]: Writing injected SQL for node "model.returns_returns.stg_style_revision"
+[0m08:22:20.702886 [debug] [Thread-1 (]: Began executing node model.returns_returns.stg_style_revision
+[0m08:22:20.705102 [debug] [Thread-1 (]: Writing runtime sql for node "model.returns_returns.stg_style_revision"
+[0m08:22:20.705442 [debug] [Thread-2 (]: Began executing node test.returns_returns.unique_stg_style_class_style_code.da9c68b4e2
+[0m08:22:20.706713 [debug] [Thread-2 (]: Writing runtime sql for node "test.returns_returns.unique_stg_style_class_style_code.da9c68b4e2"
+[0m08:22:20.707257 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.stg_style_revision"
+[0m08:22:20.707513 [debug] [Thread-1 (]: On model.returns_returns.stg_style_revision: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_style_revision"} */
+BEGIN
+[0m08:22:20.707724 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m08:22:20.708080 [debug] [Thread-2 (]: Using limnos connection "test.returns_returns.unique_stg_style_class_style_code.da9c68b4e2"
+[0m08:22:20.708377 [debug] [Thread-2 (]: On test.returns_returns.unique_stg_style_class_style_code.da9c68b4e2: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "test.returns_returns.unique_stg_style_class_style_code.da9c68b4e2"} */
+BEGIN
+[0m08:22:20.708584 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m08:22:20.776686 [debug] [Thread-1 (]: SQL status: OK in 0.069 seconds
+[0m08:22:20.779942 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.stg_style_revision"
+[0m08:22:20.780476 [debug] [Thread-1 (]: On model.returns_returns.stg_style_revision: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_style_revision"} */
+
+  
+  create view "lake"."returns_demo_staging"."stg_style_revision__dbt_tmp" as (
+    -- stg_style_revision：款式改版记录标准化
+-- 数据源：dbt_returns/seeds/style_revision.csv（人工维护，不入数据库）
+-- 由 dbt seed 加载为 seeds.style_revision 表
+
+with src as (
+    select * from "lake"."returns_demo_seeds"."style_revision"
+),
+
+renamed as (
+    select
+        cast(style_code as varchar)        as style_code,
+        cast(revision_date as date)         as revision_date,
+        cast(revision_action as varchar)    as revision_action
+    from src
+    where style_code is not null
+      and style_code not like 'EXAMPLE-%'   -- 过滤示例行
+)
+
+select * from renamed
+  );
+
+[0m08:22:20.781368 [debug] [Thread-2 (]: SQL status: OK in 0.073 seconds
+[0m08:22:20.783765 [debug] [Thread-2 (]: Using limnos connection "test.returns_returns.unique_stg_style_class_style_code.da9c68b4e2"
+[0m08:22:20.784118 [debug] [Thread-2 (]: On test.returns_returns.unique_stg_style_class_style_code.da9c68b4e2: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "test.returns_returns.unique_stg_style_class_style_code.da9c68b4e2"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    style_code as unique_field,
+    count(*) as n_records
+
+from "lake"."returns_demo_staging"."stg_style_class"
+where style_code is not null
+group by style_code
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m08:22:20.829350 [debug] [Thread-2 (]: SQL status: OK in 0.045 seconds
+[0m08:22:20.832820 [debug] [Thread-2 (]: On test.returns_returns.unique_stg_style_class_style_code.da9c68b4e2: ROLLBACK
+[0m08:22:20.844611 [debug] [Thread-1 (]: SQL status: OK in 0.064 seconds
+[0m08:22:20.849864 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.stg_style_revision"
+[0m08:22:20.850266 [debug] [Thread-1 (]: On model.returns_returns.stg_style_revision: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_style_revision"} */
+alter view "lake"."returns_demo_staging"."stg_style_revision__dbt_tmp" rename to "stg_style_revision"
+[0m08:22:20.896125 [debug] [Thread-2 (]: On test.returns_returns.unique_stg_style_class_style_code.da9c68b4e2: Close
+[0m08:22:20.899474 [info ] [Thread-2 (]: 13 of 17 PASS unique_stg_style_class_style_code ................................ [[32mPASS[0m in 0.21s]
+[0m08:22:20.900019 [debug] [Thread-2 (]: Finished running node test.returns_returns.unique_stg_style_class_style_code.da9c68b4e2
+[0m08:22:20.900600 [debug] [Thread-2 (]: Began running node model.returns_returns.int_return_joined
+[0m08:22:20.900985 [info ] [Thread-2 (]: 15 of 17 START sql view model returns_demo_intermediate.int_return_joined ...... [RUN]
+[0m08:22:20.901347 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.returns_returns.unique_stg_style_class_style_code.da9c68b4e2, now model.returns_returns.int_return_joined)
+[0m08:22:20.901573 [debug] [Thread-2 (]: Began compiling node model.returns_returns.int_return_joined
+[0m08:22:20.903162 [debug] [Thread-2 (]: Writing injected SQL for node "model.returns_returns.int_return_joined"
+[0m08:22:20.903599 [debug] [Thread-2 (]: Began executing node model.returns_returns.int_return_joined
+[0m08:22:20.905719 [debug] [Thread-2 (]: Writing runtime sql for node "model.returns_returns.int_return_joined"
+[0m08:22:20.906742 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.int_return_joined"
+[0m08:22:20.907120 [debug] [Thread-2 (]: On model.returns_returns.int_return_joined: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.int_return_joined"} */
+BEGIN
+[0m08:22:20.907333 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m08:22:20.912275 [debug] [Thread-1 (]: SQL status: OK in 0.062 seconds
+[0m08:22:20.916221 [debug] [Thread-1 (]: On model.returns_returns.stg_style_revision: COMMIT
+[0m08:22:20.916756 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.stg_style_revision"
+[0m08:22:20.917085 [debug] [Thread-1 (]: On model.returns_returns.stg_style_revision: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_style_revision"} */
+COMMIT
+[0m08:22:20.978829 [debug] [Thread-2 (]: SQL status: OK in 0.071 seconds
+[0m08:22:20.982060 [debug] [Thread-1 (]: SQL status: OK in 0.065 seconds
+[0m08:22:20.982473 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.int_return_joined"
+[0m08:22:20.982921 [debug] [Thread-2 (]: On model.returns_returns.int_return_joined: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.int_return_joined"} */
+
+  
+  create view "lake"."returns_demo_intermediate"."int_return_joined__dbt_tmp" as (
+    -- int_return_joined：退货明细宽表（简化版，不含改版 ASOF）
+-- 一行一退货明细，附 is_do_good（款号是否 do_good）
+-- 来源：stg_return_report LEFT JOIN stg_style_class ON style = style_code
+-- 改版上下文（最近一次改版）按方案 A 暂不做，后续如需可在看板层直接 join style_revision
+
+with r as (
+    select * from "lake"."returns_demo_staging"."stg_return_report"
+),
+
+sc as (
+    select * from "lake"."returns_demo_staging"."stg_style_class"
+),
+
+joined as (
+    select
+        r.src_id,
+        r.src_table,
+        r.return_date_str,
+        r.return_date_dt,
+        r.order_id,
+        r.sku,
+        r.asin,
+        r.fnsku,
+        r.product_name,
+        r.quantity,
+        r.fulfillment_center_id,
+        r.detailed_disposition,
+        r.reason,
+        r.status,
+        r.license_plate_number,
+        r.customer_comments,
+        r.deal_purchase_date,
+        r.deal_return_date,
+        r.shop_code,
+        r.deleted,
+        r.create_time,
+        r.last_modified_time,
+        r.style,
+        r.color,
+        r.size_code,
+        r.three_class,
+        sc.is_do_good
+    from r
+    left join sc on r.style = sc.style_code
+)
+
+select * from joined
+  );
+
+[0m08:22:20.986872 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.stg_style_revision"
+[0m08:22:20.987213 [debug] [Thread-1 (]: On model.returns_returns.stg_style_revision: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_style_revision"} */
+
+      drop view if exists "lake"."returns_demo_staging"."stg_style_revision__dbt_backup"
+    
+[0m08:22:21.079696 [debug] [Thread-2 (]: SQL status: OK in 0.096 seconds
+[0m08:22:21.081190 [debug] [Thread-1 (]: SQL status: OK in 0.094 seconds
+[0m08:22:21.085104 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.int_return_joined"
+[0m08:22:21.085824 [debug] [Thread-1 (]: On model.returns_returns.stg_style_revision: Close
+[0m08:22:21.086119 [debug] [Thread-2 (]: On model.returns_returns.int_return_joined: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.int_return_joined"} */
+alter view "lake"."returns_demo_intermediate"."int_return_joined__dbt_tmp" rename to "int_return_joined"
+[0m08:22:21.089857 [info ] [Thread-1 (]: 14 of 17 OK created sql view model returns_demo_staging.stg_style_revision ..... [[32mOK[0m in 0.39s]
+[0m08:22:21.090485 [debug] [Thread-1 (]: Finished running node model.returns_returns.stg_style_revision
+[0m08:22:21.147626 [debug] [Thread-2 (]: SQL status: OK in 0.061 seconds
+[0m08:22:21.151252 [debug] [Thread-2 (]: On model.returns_returns.int_return_joined: COMMIT
+[0m08:22:21.151588 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.int_return_joined"
+[0m08:22:21.151793 [debug] [Thread-2 (]: On model.returns_returns.int_return_joined: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.int_return_joined"} */
+COMMIT
+[0m08:22:21.223487 [debug] [Thread-2 (]: SQL status: OK in 0.071 seconds
+[0m08:22:21.227603 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.int_return_joined"
+[0m08:22:21.228437 [debug] [Thread-2 (]: On model.returns_returns.int_return_joined: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.int_return_joined"} */
+
+      drop view if exists "lake"."returns_demo_intermediate"."int_return_joined__dbt_backup"
+    
+[0m08:22:21.328295 [debug] [Thread-2 (]: SQL status: OK in 0.099 seconds
+[0m08:22:21.331799 [debug] [Thread-2 (]: On model.returns_returns.int_return_joined: Close
+[0m08:22:21.334450 [info ] [Thread-2 (]: 15 of 17 OK created sql view model returns_demo_intermediate.int_return_joined . [[32mOK[0m in 0.43s]
+[0m08:22:21.334902 [debug] [Thread-2 (]: Finished running node model.returns_returns.int_return_joined
+[0m08:22:21.335655 [debug] [Thread-1 (]: Began running node model.returns_returns.mart_return_rate
+[0m08:22:21.336355 [debug] [Thread-2 (]: Began running node model.returns_returns.mart_returns_summary
+[0m08:22:21.336011 [info ] [Thread-1 (]: 16 of 17 START sql table model returns_demo_marts.mart_return_rate ............. [RUN]
+[0m08:22:21.337434 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.returns_returns.stg_style_revision, now model.returns_returns.mart_return_rate)
+[0m08:22:21.337785 [debug] [Thread-1 (]: Began compiling node model.returns_returns.mart_return_rate
+[0m08:22:21.336928 [info ] [Thread-2 (]: 17 of 17 START sql table model returns_demo_marts.mart_returns_summary ......... [RUN]
+[0m08:22:21.339875 [debug] [Thread-1 (]: Writing injected SQL for node "model.returns_returns.mart_return_rate"
+[0m08:22:21.340401 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.returns_returns.int_return_joined, now model.returns_returns.mart_returns_summary)
+[0m08:22:21.340811 [debug] [Thread-2 (]: Began compiling node model.returns_returns.mart_returns_summary
+[0m08:22:21.342898 [debug] [Thread-2 (]: Writing injected SQL for node "model.returns_returns.mart_returns_summary"
+[0m08:22:21.343478 [debug] [Thread-1 (]: Began executing node model.returns_returns.mart_return_rate
+[0m08:22:21.348906 [debug] [Thread-2 (]: Began executing node model.returns_returns.mart_returns_summary
+[0m08:22:21.364019 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.mart_return_rate"
+[0m08:22:21.369567 [debug] [Thread-1 (]: On model.returns_returns.mart_return_rate: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.mart_return_rate"} */
+SELECT version()
+[0m08:22:21.374338 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.mart_returns_summary"
+[0m08:22:21.374700 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m08:22:21.375078 [debug] [Thread-2 (]: On model.returns_returns.mart_returns_summary: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.mart_returns_summary"} */
+SELECT version()
+[0m08:22:21.375427 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m08:22:21.394696 [debug] [Thread-1 (]: SQL status: OK in 0.020 seconds
+[0m08:22:21.412860 [debug] [Thread-2 (]: SQL status: OK in 0.037 seconds
+[0m08:22:21.429385 [debug] [Thread-2 (]: Writing runtime sql for node "model.returns_returns.mart_returns_summary"
+[0m08:22:21.429903 [debug] [Thread-1 (]: Writing runtime sql for node "model.returns_returns.mart_return_rate"
+[0m08:22:21.430843 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.mart_returns_summary"
+[0m08:22:21.431236 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.mart_return_rate"
+[0m08:22:21.431544 [debug] [Thread-2 (]: On model.returns_returns.mart_returns_summary: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.mart_returns_summary"} */
+BEGIN
+[0m08:22:21.431853 [debug] [Thread-1 (]: On model.returns_returns.mart_return_rate: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.mart_return_rate"} */
+BEGIN
+[0m08:22:21.495960 [debug] [Thread-2 (]: SQL status: OK in 0.064 seconds
+[0m08:22:21.496715 [debug] [Thread-1 (]: SQL status: OK in 0.064 seconds
+[0m08:22:21.499274 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.mart_returns_summary"
+[0m08:22:21.499777 [debug] [Thread-2 (]: On model.returns_returns.mart_returns_summary: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.mart_returns_summary"} */
+
+    
+
+    create  table
+      "lake"."returns_demo_marts"."mart_returns_summary__dbt_tmp"
+  
+    
+    as (
+      -- mart_returns_summary：退货聚合（无 refund_amount，用 quantity；region→shop_code）
+-- 粒度：style × return_date_dt × shop_code × reason
+-- 来源：int_return_joined（即 stg_return_report 明细 + is_do_good）
+-- 看板可在此基础上向上 roll up（按款号/日期/店铺/原因任意聚合）
+
+with src as (
+    select * from "lake"."returns_demo_intermediate"."int_return_joined"
+),
+
+agg as (
+    select
+        style,
+        return_date_dt,
+        shop_code,
+        reason,
+        count(*)                            as return_cnt,
+        coalesce(sum(quantity), 0)          as return_qty,
+        count(distinct order_id)            as return_order_cnt,
+        count(*) filter (where is_do_good = 'Y') as do_good_return_cnt,
+        count(*) filter (where is_do_good = 'N') as normal_return_cnt
+    from src
+    group by 1, 2, 3, 4
+)
+
+select * from agg
+    );
+    
+  
+[0m08:22:21.500223 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.mart_return_rate"
+[0m08:22:21.501170 [debug] [Thread-1 (]: On model.returns_returns.mart_return_rate: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.mart_return_rate"} */
+
+    
+
+    create  table
+      "lake"."returns_demo_marts"."mart_return_rate__dbt_tmp"
+  
+    
+    as (
+      -- mart_return_rate：退货率（订单口径）
+-- 粒度：style_code × purchases_date
+-- 分母 sales_qty：stg_day_sales.purchases_quantity（销售只在日销表）
+-- 分子 ret_qty：int_return_joined.quantity，按 deal_purchase_date 归到订单日
+-- 日销表 return_quantity 历史段大量为 null，退货量 / 退货率分子一律不用它
+
+with sales as (
+    select
+        style_code,
+        purchases_date,
+        sum(purchases_quantity) as sales_qty,
+        count(distinct sku)     as sku_cnt
+    from "lake"."returns_demo_staging"."stg_day_sales"
+    where coalesce(deleted, false) = false
+      and style_code is not null
+    group by 1, 2
+),
+
+returns as (
+    select
+        style as style_code,
+        deal_purchase_date as purchases_date,
+        coalesce(sum(quantity), 0) as ret_qty
+    from "lake"."returns_demo_intermediate"."int_return_joined"
+    where style is not null
+      and deal_purchase_date is not null
+    group by 1, 2
+),
+
+keys as (
+    select style_code, purchases_date from sales
+    union
+    select style_code, purchases_date from returns
+),
+
+joined as (
+    select
+        k.style_code,
+        k.purchases_date,
+        coalesce(s.sales_qty, 0) as sales_qty,
+        coalesce(r.ret_qty, 0)   as ret_qty,
+        coalesce(s.sku_cnt, 0)   as sku_cnt
+    from keys k
+    left join sales s
+        on k.style_code = s.style_code
+       and k.purchases_date = s.purchases_date
+    left join returns r
+        on k.style_code = r.style_code
+       and k.purchases_date = r.purchases_date
+)
+
+select
+    *,
+    case
+        when coalesce(sales_qty, 0) = 0 then null
+        else cast(ret_qty as double) / cast(sales_qty as double)
+    end as return_rate
+from joined
+    );
+    
+  
+[0m08:22:21.658480 [debug] [Thread-1 (]: SQL status: OK in 0.157 seconds
+[0m08:22:21.660543 [debug] [Thread-2 (]: SQL status: OK in 0.160 seconds
+[0m08:22:21.663692 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.mart_return_rate"
+[0m08:22:21.664083 [debug] [Thread-1 (]: On model.returns_returns.mart_return_rate: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.mart_return_rate"} */
+alter table "lake"."returns_demo_marts"."mart_return_rate__dbt_tmp" rename to "mart_return_rate"
+[0m08:22:21.666839 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.mart_returns_summary"
+[0m08:22:21.667250 [debug] [Thread-2 (]: On model.returns_returns.mart_returns_summary: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.mart_returns_summary"} */
+alter table "lake"."returns_demo_marts"."mart_returns_summary__dbt_tmp" rename to "mart_returns_summary"
+[0m08:22:21.727906 [debug] [Thread-1 (]: SQL status: OK in 0.063 seconds
+[0m08:22:21.729919 [debug] [Thread-2 (]: SQL status: OK in 0.062 seconds
+[0m08:22:21.733920 [debug] [Thread-1 (]: On model.returns_returns.mart_return_rate: COMMIT
+[0m08:22:21.734294 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.mart_return_rate"
+[0m08:22:21.734542 [debug] [Thread-1 (]: On model.returns_returns.mart_return_rate: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.mart_return_rate"} */
+COMMIT
+[0m08:22:21.737412 [debug] [Thread-2 (]: On model.returns_returns.mart_returns_summary: COMMIT
+[0m08:22:21.737790 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.mart_returns_summary"
+[0m08:22:21.738053 [debug] [Thread-2 (]: On model.returns_returns.mart_returns_summary: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.mart_returns_summary"} */
+COMMIT
+[0m08:22:21.802154 [debug] [Thread-1 (]: SQL status: OK in 0.067 seconds
+[0m08:22:21.805728 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.mart_return_rate"
+[0m08:22:21.806017 [debug] [Thread-1 (]: On model.returns_returns.mart_return_rate: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.mart_return_rate"} */
+
+      drop table if exists "lake"."returns_demo_marts"."mart_return_rate__dbt_backup"
+    
+[0m08:22:21.894115 [debug] [Thread-2 (]: SQL status: OK in 0.156 seconds
+[0m08:22:21.899035 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.mart_returns_summary"
+[0m08:22:21.899435 [debug] [Thread-2 (]: On model.returns_returns.mart_returns_summary: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.mart_returns_summary"} */
+
+      drop table if exists "lake"."returns_demo_marts"."mart_returns_summary__dbt_backup"
+    
+[0m08:22:21.904177 [debug] [Thread-1 (]: SQL status: OK in 0.098 seconds
+[0m08:22:21.907849 [debug] [Thread-1 (]: On model.returns_returns.mart_return_rate: Close
+[0m08:22:21.910841 [info ] [Thread-1 (]: 16 of 17 OK created sql table model returns_demo_marts.mart_return_rate ........ [[32mOK[0m in 0.57s]
+[0m08:22:21.911333 [debug] [Thread-1 (]: Finished running node model.returns_returns.mart_return_rate
+[0m08:22:21.991831 [debug] [Thread-2 (]: SQL status: OK in 0.092 seconds
+[0m08:22:21.994824 [debug] [Thread-2 (]: On model.returns_returns.mart_returns_summary: Close
+[0m08:22:21.997455 [info ] [Thread-2 (]: 17 of 17 OK created sql table model returns_demo_marts.mart_returns_summary .... [[32mOK[0m in 0.66s]
+[0m08:22:21.997988 [debug] [Thread-2 (]: Finished running node model.returns_returns.mart_returns_summary
+[0m08:22:21.999376 [debug] [MainThread]: Using limnos connection "master"
+[0m08:22:21.999622 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "master"} */
+BEGIN
+[0m08:22:21.999778 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m08:22:22.068438 [debug] [MainThread]: SQL status: OK in 0.069 seconds
+[0m08:22:22.070944 [debug] [MainThread]: On master: COMMIT
+[0m08:22:22.071270 [debug] [MainThread]: Using limnos connection "master"
+[0m08:22:22.071460 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "master"} */
+COMMIT
+[0m08:22:22.134076 [debug] [MainThread]: SQL status: OK in 0.062 seconds
+[0m08:22:22.136315 [debug] [MainThread]: On master: Close
+[0m08:22:22.140044 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m08:22:22.140481 [debug] [MainThread]: Connection 'list_lake_returns_demo_seeds' was properly closed.
+[0m08:22:22.140678 [debug] [MainThread]: Connection 'model.returns_returns.mart_return_rate' was properly closed.
+[0m08:22:22.140852 [debug] [MainThread]: Connection 'model.returns_returns.mart_returns_summary' was properly closed.
+[0m08:22:22.141196 [info ] [MainThread]: 
+[0m08:22:22.141478 [info ] [MainThread]: Finished running 1 seed, 2 table models, 8 data tests, 6 view models in 0 hours 0 minutes and 4.81 seconds (4.81s).
+[0m08:22:22.143524 [debug] [MainThread]: Command end result
+[0m08:22:22.170014 [debug] [MainThread]: Wrote artifact WritableManifest to /demo/target/manifest.json
+[0m08:22:22.172043 [debug] [MainThread]: Wrote artifact SemanticManifest to /demo/target/semantic_manifest.json
+[0m08:22:22.173609 [debug] [MainThread]: Wrote artifact OsiDocument to /demo/target/osi_document.json
+[0m08:22:22.179133 [debug] [MainThread]: Wrote artifact RunExecutionResult to /demo/target/run_results.json
+[0m08:22:22.179411 [info ] [MainThread]: 
+[0m08:22:22.179695 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m08:22:22.179978 [info ] [MainThread]: 
+[0m08:22:22.180263 [info ] [MainThread]: Done. PASS=17 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=17
+[0m08:22:22.181801 [debug] [MainThread]: Resource report: {"command_name": "build", "command_success": true, "command_wall_clock_time": 7.255203, "process_in_blocks": "0", "process_kernel_time": 0.59634, "process_mem_max_rss": "259052", "process_out_blocks": "0", "process_user_time": 4.851862}
+[0m08:22:22.182244 [debug] [MainThread]: Command `dbt build` succeeded at 08:22:22.182169 after 7.26 seconds
+[0m08:22:22.182449 [debug] [MainThread]: Flushing usage events
+
+
+============================== 02:15:45.527879 | 66181508-238f-484c-98e5-20a5d6120b4b ==============================
+[0m02:15:45.527879 [info ] [MainThread]: Running with dbt=1.12.8
+[0m02:15:45.534036 [debug] [MainThread]: running dbt with arguments {'empty': 'False', 'profiles_dir': '/demo', 'warn_error': 'None', 'log_cache_events': 'False', 'indirect_selection': 'eager', 'invocation_command': 'dbt build --profiles-dir /demo --project-dir /demo', 'use_colors': 'True', 'maximum_seed_size_mib': '1', 'partial_parse': 'True', 'version_check': 'True', 'send_anonymous_usage_stats': 'False', 'hints_enabled': 'True', 'write_json': 'True', 'fail_fast': 'False', 'introspect': 'True', 'debug': 'False', 'target_path': 'None', 'printer_width': '80', 'no_print': 'None', 'log_format': 'default', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'use_experimental_parser': 'False', 'log_path': '/demo/logs', 'cache_selected_only': 'False', 'static_parser': 'True', 'quiet': 'False'}
+[0m02:15:45.931384 [info ] [MainThread]: Registered adapter: limnos=0.1.0
+[0m02:15:45.992826 [debug] [MainThread]: checksum: a9591537a125d2d0d5c6cf0c24469dd373a840d331aef39a1775a440cd62c13c, vars: {}, profile: returns_returns, target: lake, version: 1.12.8
+[0m02:15:46.162058 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m02:15:46.162354 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m02:15:46.162535 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m02:15:46.292065 [debug] [MainThread]: Wrote artifact WritableManifest to /demo/target/manifest.json
+[0m02:15:46.294148 [debug] [MainThread]: Wrote artifact SemanticManifest to /demo/target/semantic_manifest.json
+[0m02:15:46.309741 [debug] [MainThread]: Wrote artifact OsiDocument to /demo/target/osi_document.json
+[0m02:15:46.336334 [info ] [MainThread]: Found 8 models, 1 seed, 8 data tests, 4 sources, 517 macros
+[0m02:15:46.338472 [info ] [MainThread]: 
+[0m02:15:46.338745 [info ] [MainThread]: Concurrency: 2 threads (target='lake')
+[0m02:15:46.339012 [info ] [MainThread]: 
+[0m02:15:46.339417 [debug] [MainThread]: Acquiring new limnos connection 'master'
+[0m02:15:46.343371 [debug] [ThreadPool]: Acquiring new limnos connection 'list_lake'
+[0m02:15:46.354006 [debug] [ThreadPool]: Acquiring new limnos connection 'list_lake'
+[0m02:15:46.384411 [debug] [ThreadPool]: Using limnos connection "list_lake"
+[0m02:15:46.384741 [debug] [ThreadPool]: Using limnos connection "list_lake"
+[0m02:15:46.385039 [debug] [ThreadPool]: On list_lake: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "list_lake"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"lake"'
+    
+  
+  
+[0m02:15:46.385284 [debug] [ThreadPool]: On list_lake: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "list_lake"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"lake"'
+    
+  
+  
+[0m02:15:46.385510 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m02:15:46.385715 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m02:15:46.471233 [debug] [ThreadPool]: SQL status: OK in 0.086 seconds
+[0m02:15:46.472476 [debug] [ThreadPool]: SQL status: OK in 0.087 seconds
+[0m02:15:46.475191 [debug] [ThreadPool]: On list_lake: Close
+[0m02:15:46.475567 [debug] [ThreadPool]: On list_lake: Close
+[0m02:15:46.478992 [debug] [ThreadPool]: Using limnos connection "list_lake"
+[0m02:15:46.480326 [debug] [ThreadPool]: Using limnos connection "list_lake"
+[0m02:15:46.480588 [debug] [ThreadPool]: On list_lake: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "list_lake"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"lake"'
+    
+  
+  
+[0m02:15:46.480905 [debug] [ThreadPool]: On list_lake: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "list_lake"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"lake"'
+    
+  
+  
+[0m02:15:46.481161 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m02:15:46.481372 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m02:15:46.501070 [debug] [ThreadPool]: SQL status: OK in 0.020 seconds
+[0m02:15:46.504343 [debug] [ThreadPool]: On list_lake: Close
+[0m02:15:46.505777 [debug] [ThreadPool]: SQL status: OK in 0.024 seconds
+[0m02:15:46.509111 [debug] [ThreadPool]: On list_lake: Close
+[0m02:15:46.512409 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_lake, now create_lake_returns_demo_marts)
+[0m02:15:46.512857 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_lake, now create_lake_returns_demo_intermediate)
+[0m02:15:46.513264 [debug] [ThreadPool]: Creating schema "database: "lake"
+schema: "returns_demo_marts"
+"
+[0m02:15:46.513648 [debug] [ThreadPool]: Creating schema "database: "lake"
+schema: "returns_demo_intermediate"
+"
+[0m02:15:46.519218 [debug] [ThreadPool]: Using limnos connection "create_lake_returns_demo_marts"
+[0m02:15:46.520229 [debug] [ThreadPool]: Using limnos connection "create_lake_returns_demo_intermediate"
+[0m02:15:46.520554 [debug] [ThreadPool]: On create_lake_returns_demo_marts: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "create_lake_returns_demo_marts"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='lake'
+        and type != 'duckdb'
+    
+  
+[0m02:15:46.520809 [debug] [ThreadPool]: On create_lake_returns_demo_intermediate: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "create_lake_returns_demo_intermediate"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='lake'
+        and type != 'duckdb'
+    
+  
+[0m02:15:46.521052 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m02:15:46.521261 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m02:15:46.540497 [debug] [ThreadPool]: SQL status: OK in 0.019 seconds
+[0m02:15:46.544075 [debug] [ThreadPool]: Using limnos connection "create_lake_returns_demo_marts"
+[0m02:15:46.544421 [debug] [ThreadPool]: On create_lake_returns_demo_marts: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "create_lake_returns_demo_marts"} */
+BEGIN
+[0m02:15:46.545148 [debug] [ThreadPool]: SQL status: OK in 0.024 seconds
+[0m02:15:46.548693 [debug] [ThreadPool]: Using limnos connection "create_lake_returns_demo_intermediate"
+[0m02:15:46.549048 [debug] [ThreadPool]: On create_lake_returns_demo_intermediate: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "create_lake_returns_demo_intermediate"} */
+BEGIN
+[0m02:15:46.617939 [debug] [ThreadPool]: SQL status: OK in 0.073 seconds
+[0m02:15:46.623789 [debug] [ThreadPool]: SQL status: OK in 0.074 seconds
+[0m02:15:46.624611 [debug] [ThreadPool]: Using limnos connection "create_lake_returns_demo_marts"
+[0m02:15:46.624883 [debug] [ThreadPool]: On create_lake_returns_demo_marts: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "create_lake_returns_demo_marts"} */
+
+    
+    
+        
+        
+            create schema if not exists "lake"."returns_demo_marts"
+        
+    
+[0m02:15:46.626379 [debug] [ThreadPool]: Using limnos connection "create_lake_returns_demo_intermediate"
+[0m02:15:46.626710 [debug] [ThreadPool]: On create_lake_returns_demo_intermediate: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "create_lake_returns_demo_intermediate"} */
+
+    
+    
+        
+        
+            create schema if not exists "lake"."returns_demo_intermediate"
+        
+    
+[0m02:15:46.706172 [debug] [ThreadPool]: SQL status: OK in 0.081 seconds
+[0m02:15:46.707131 [debug] [ThreadPool]: SQL status: OK in 0.080 seconds
+[0m02:15:46.710465 [debug] [ThreadPool]: On create_lake_returns_demo_intermediate: COMMIT
+[0m02:15:46.710820 [debug] [ThreadPool]: On create_lake_returns_demo_marts: COMMIT
+[0m02:15:46.711082 [debug] [ThreadPool]: Using limnos connection "create_lake_returns_demo_intermediate"
+[0m02:15:46.711373 [debug] [ThreadPool]: Using limnos connection "create_lake_returns_demo_marts"
+[0m02:15:46.711641 [debug] [ThreadPool]: On create_lake_returns_demo_intermediate: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "create_lake_returns_demo_intermediate"} */
+COMMIT
+[0m02:15:46.711884 [debug] [ThreadPool]: On create_lake_returns_demo_marts: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "create_lake_returns_demo_marts"} */
+COMMIT
+[0m02:15:46.787106 [debug] [ThreadPool]: SQL status: OK in 0.075 seconds
+[0m02:15:46.788447 [debug] [ThreadPool]: SQL status: OK in 0.076 seconds
+[0m02:15:46.798469 [debug] [ThreadPool]: On create_lake_returns_demo_marts: Close
+[0m02:15:46.798859 [debug] [ThreadPool]: On create_lake_returns_demo_intermediate: Close
+[0m02:15:46.803444 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_lake_returns_demo_marts, now create_lake_returns_demo_staging)
+[0m02:15:46.804422 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_lake_returns_demo_intermediate, now create_lake_returns_demo_seeds)
+[0m02:15:46.804839 [debug] [ThreadPool]: Creating schema "database: "lake"
+schema: "returns_demo_staging"
+"
+[0m02:15:46.805274 [debug] [ThreadPool]: Creating schema "database: "lake"
+schema: "returns_demo_seeds"
+"
+[0m02:15:46.806326 [debug] [ThreadPool]: Using limnos connection "create_lake_returns_demo_staging"
+[0m02:15:46.807396 [debug] [ThreadPool]: Using limnos connection "create_lake_returns_demo_seeds"
+[0m02:15:46.807672 [debug] [ThreadPool]: On create_lake_returns_demo_staging: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "create_lake_returns_demo_staging"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='lake'
+        and type != 'duckdb'
+    
+  
+[0m02:15:46.807911 [debug] [ThreadPool]: On create_lake_returns_demo_seeds: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "create_lake_returns_demo_seeds"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='lake'
+        and type != 'duckdb'
+    
+  
+[0m02:15:46.808139 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m02:15:46.808341 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m02:15:46.832992 [debug] [ThreadPool]: SQL status: OK in 0.025 seconds
+[0m02:15:46.837360 [debug] [ThreadPool]: Using limnos connection "create_lake_returns_demo_staging"
+[0m02:15:46.837717 [debug] [ThreadPool]: On create_lake_returns_demo_staging: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "create_lake_returns_demo_staging"} */
+BEGIN
+[0m02:15:46.838739 [debug] [ThreadPool]: SQL status: OK in 0.030 seconds
+[0m02:15:46.843087 [debug] [ThreadPool]: Using limnos connection "create_lake_returns_demo_seeds"
+[0m02:15:46.843510 [debug] [ThreadPool]: On create_lake_returns_demo_seeds: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "create_lake_returns_demo_seeds"} */
+BEGIN
+[0m02:15:46.902477 [debug] [ThreadPool]: SQL status: OK in 0.064 seconds
+[0m02:15:46.907837 [debug] [ThreadPool]: Using limnos connection "create_lake_returns_demo_staging"
+[0m02:15:46.908477 [debug] [ThreadPool]: On create_lake_returns_demo_staging: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "create_lake_returns_demo_staging"} */
+
+    
+    
+        
+        
+            create schema if not exists "lake"."returns_demo_staging"
+        
+    
+[0m02:15:46.911164 [debug] [ThreadPool]: SQL status: OK in 0.067 seconds
+[0m02:15:46.915081 [debug] [ThreadPool]: Using limnos connection "create_lake_returns_demo_seeds"
+[0m02:15:46.915867 [debug] [ThreadPool]: On create_lake_returns_demo_seeds: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "create_lake_returns_demo_seeds"} */
+
+    
+    
+        
+        
+            create schema if not exists "lake"."returns_demo_seeds"
+        
+    
+[0m02:15:46.990697 [debug] [ThreadPool]: SQL status: OK in 0.082 seconds
+[0m02:15:46.998189 [debug] [ThreadPool]: SQL status: OK in 0.082 seconds
+[0m02:15:47.000391 [debug] [ThreadPool]: On create_lake_returns_demo_staging: COMMIT
+[0m02:15:47.001549 [debug] [ThreadPool]: Using limnos connection "create_lake_returns_demo_staging"
+[0m02:15:47.002030 [debug] [ThreadPool]: On create_lake_returns_demo_staging: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "create_lake_returns_demo_staging"} */
+COMMIT
+[0m02:15:47.004769 [debug] [ThreadPool]: On create_lake_returns_demo_seeds: COMMIT
+[0m02:15:47.005373 [debug] [ThreadPool]: Using limnos connection "create_lake_returns_demo_seeds"
+[0m02:15:47.005802 [debug] [ThreadPool]: On create_lake_returns_demo_seeds: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "create_lake_returns_demo_seeds"} */
+COMMIT
+[0m02:15:47.081209 [debug] [ThreadPool]: SQL status: OK in 0.078 seconds
+[0m02:15:47.085466 [debug] [ThreadPool]: SQL status: OK in 0.079 seconds
+[0m02:15:47.090495 [debug] [ThreadPool]: On create_lake_returns_demo_staging: Close
+[0m02:15:47.093893 [debug] [ThreadPool]: On create_lake_returns_demo_seeds: Close
+[0m02:15:47.100896 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_lake_returns_demo_seeds, now list_lake_returns_demo_marts)
+[0m02:15:47.105276 [debug] [ThreadPool]: Using limnos connection "list_lake_returns_demo_marts"
+[0m02:15:47.105705 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_lake_returns_demo_staging, now list_lake_returns_demo_intermediate)
+[0m02:15:47.106020 [debug] [ThreadPool]: On list_lake_returns_demo_marts: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "list_lake_returns_demo_marts"} */
+BEGIN
+[0m02:15:47.107203 [debug] [ThreadPool]: Using limnos connection "list_lake_returns_demo_intermediate"
+[0m02:15:47.107477 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m02:15:47.107730 [debug] [ThreadPool]: On list_lake_returns_demo_intermediate: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "list_lake_returns_demo_intermediate"} */
+BEGIN
+[0m02:15:47.108165 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m02:15:47.194756 [debug] [ThreadPool]: SQL status: OK in 0.087 seconds
+[0m02:15:47.202010 [debug] [ThreadPool]: SQL status: OK in 0.094 seconds
+[0m02:15:47.202897 [debug] [ThreadPool]: Using limnos connection "list_lake_returns_demo_marts"
+[0m02:15:47.203614 [debug] [ThreadPool]: On list_lake_returns_demo_marts: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "list_lake_returns_demo_marts"} */
+select
+      'lake' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'returns_demo_marts'
+    and lower(table_catalog) = 'lake'
+  
+[0m02:15:47.207894 [debug] [ThreadPool]: Using limnos connection "list_lake_returns_demo_intermediate"
+[0m02:15:47.208354 [debug] [ThreadPool]: On list_lake_returns_demo_intermediate: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "list_lake_returns_demo_intermediate"} */
+select
+      'lake' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'returns_demo_intermediate'
+    and lower(table_catalog) = 'lake'
+  
+[0m02:15:47.221193 [debug] [ThreadPool]: SQL status: OK in 0.017 seconds
+[0m02:15:47.224671 [debug] [ThreadPool]: SQL status: OK in 0.016 seconds
+[0m02:15:47.225181 [debug] [ThreadPool]: On list_lake_returns_demo_marts: ROLLBACK
+[0m02:15:47.228265 [debug] [ThreadPool]: On list_lake_returns_demo_intermediate: ROLLBACK
+[0m02:15:47.289053 [debug] [ThreadPool]: On list_lake_returns_demo_marts: Close
+[0m02:15:47.291441 [debug] [ThreadPool]: On list_lake_returns_demo_intermediate: Close
+[0m02:15:47.292952 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_lake_returns_demo_marts, now list_lake_returns_demo_staging)
+[0m02:15:47.294725 [debug] [ThreadPool]: Using limnos connection "list_lake_returns_demo_staging"
+[0m02:15:47.295016 [debug] [ThreadPool]: On list_lake_returns_demo_staging: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "list_lake_returns_demo_staging"} */
+BEGIN
+[0m02:15:47.295302 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m02:15:47.295734 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_lake_returns_demo_intermediate, now list_lake_returns_demo_seeds)
+[0m02:15:47.296847 [debug] [ThreadPool]: Using limnos connection "list_lake_returns_demo_seeds"
+[0m02:15:47.297379 [debug] [ThreadPool]: On list_lake_returns_demo_seeds: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "list_lake_returns_demo_seeds"} */
+BEGIN
+[0m02:15:47.297588 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m02:15:47.374307 [debug] [ThreadPool]: SQL status: OK in 0.079 seconds
+[0m02:15:47.378237 [debug] [ThreadPool]: SQL status: OK in 0.080 seconds
+[0m02:15:47.380472 [debug] [ThreadPool]: Using limnos connection "list_lake_returns_demo_staging"
+[0m02:15:47.381361 [debug] [ThreadPool]: On list_lake_returns_demo_staging: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "list_lake_returns_demo_staging"} */
+select
+      'lake' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'returns_demo_staging'
+    and lower(table_catalog) = 'lake'
+  
+[0m02:15:47.383400 [debug] [ThreadPool]: Using limnos connection "list_lake_returns_demo_seeds"
+[0m02:15:47.384005 [debug] [ThreadPool]: On list_lake_returns_demo_seeds: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "list_lake_returns_demo_seeds"} */
+select
+      'lake' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'returns_demo_seeds'
+    and lower(table_catalog) = 'lake'
+  
+[0m02:15:47.401767 [debug] [ThreadPool]: SQL status: OK in 0.020 seconds
+[0m02:15:47.404323 [debug] [ThreadPool]: SQL status: OK in 0.020 seconds
+[0m02:15:47.406791 [debug] [ThreadPool]: On list_lake_returns_demo_staging: ROLLBACK
+[0m02:15:47.408139 [debug] [ThreadPool]: On list_lake_returns_demo_seeds: ROLLBACK
+[0m02:15:47.492823 [debug] [ThreadPool]: On list_lake_returns_demo_staging: Close
+[0m02:15:47.494644 [debug] [ThreadPool]: On list_lake_returns_demo_seeds: Close
+[0m02:15:47.502534 [debug] [MainThread]: Using limnos connection "master"
+[0m02:15:47.502833 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "master"} */
+BEGIN
+[0m02:15:47.503074 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m02:15:47.569826 [debug] [MainThread]: SQL status: OK in 0.067 seconds
+[0m02:15:47.571938 [debug] [MainThread]: On master: COMMIT
+[0m02:15:47.572544 [debug] [MainThread]: Using limnos connection "master"
+[0m02:15:47.572732 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "master"} */
+COMMIT
+[0m02:15:47.645794 [debug] [MainThread]: SQL status: OK in 0.073 seconds
+[0m02:15:47.650013 [debug] [MainThread]: On master: Close
+[0m02:15:47.658336 [debug] [Thread-1 (]: Began running node model.returns_returns.stg_day_sales
+[0m02:15:47.658702 [debug] [Thread-2 (]: Began running node model.returns_returns.stg_return_report
+[0m02:15:47.659108 [info ] [Thread-1 (]: 1 of 17 START sql view model returns_demo_staging.stg_day_sales ................ [RUN]
+[0m02:15:47.659585 [info ] [Thread-2 (]: 2 of 17 START sql view model returns_demo_staging.stg_return_report ............ [RUN]
+[0m02:15:47.660467 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_lake_returns_demo_staging, now model.returns_returns.stg_day_sales)
+[0m02:15:47.661379 [debug] [Thread-2 (]: Acquiring new limnos connection 'model.returns_returns.stg_return_report'
+[0m02:15:47.661675 [debug] [Thread-1 (]: Began compiling node model.returns_returns.stg_day_sales
+[0m02:15:47.661985 [debug] [Thread-2 (]: Began compiling node model.returns_returns.stg_return_report
+[0m02:15:47.667562 [debug] [Thread-1 (]: Writing injected SQL for node "model.returns_returns.stg_day_sales"
+[0m02:15:47.669286 [debug] [Thread-2 (]: Writing injected SQL for node "model.returns_returns.stg_return_report"
+[0m02:15:47.669985 [debug] [Thread-2 (]: Began executing node model.returns_returns.stg_return_report
+[0m02:15:47.670353 [debug] [Thread-1 (]: Began executing node model.returns_returns.stg_day_sales
+[0m02:15:47.671756 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.stg_return_report"
+[0m02:15:47.672864 [debug] [Thread-2 (]: On model.returns_returns.stg_return_report: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_return_report"} */
+select database_name, type from duckdb_databases()
+[0m02:15:47.673114 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m02:15:47.690003 [debug] [Thread-2 (]: SQL status: OK in 0.017 seconds
+[0m02:15:47.725599 [debug] [Thread-1 (]: Writing runtime sql for node "model.returns_returns.stg_day_sales"
+[0m02:15:47.726686 [debug] [Thread-2 (]: Writing runtime sql for node "model.returns_returns.stg_return_report"
+[0m02:15:47.727359 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.stg_day_sales"
+[0m02:15:47.727663 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.stg_return_report"
+[0m02:15:47.727914 [debug] [Thread-1 (]: On model.returns_returns.stg_day_sales: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_day_sales"} */
+BEGIN
+[0m02:15:47.728187 [debug] [Thread-2 (]: On model.returns_returns.stg_return_report: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_return_report"} */
+BEGIN
+[0m02:15:47.728430 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m02:15:47.808366 [debug] [Thread-2 (]: SQL status: OK in 0.079 seconds
+[0m02:15:47.810824 [debug] [Thread-1 (]: SQL status: OK in 0.082 seconds
+[0m02:15:47.817324 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.stg_return_report"
+[0m02:15:47.818719 [debug] [Thread-2 (]: On model.returns_returns.stg_return_report: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_return_report"} */
+
+  
+  create view "lake"."returns_demo_staging"."stg_return_report__dbt_tmp" as (
+    -- stg_return_report：退货明细标准化
+-- 数据源：raw.return_report（由 ingest_mysql.py 构建，已去重 + 派生 style/color/size/three_class）
+-- 款号字段：style（来自 sku_dim 命中或 sku 解析兜底）
+
+with src as (
+    select * from "lake"."raw_returns_demo"."return_report"
+),
+
+renamed as (
+    select
+        cast(src_id              as bigint)   as src_id,
+        cast(src_table           as varchar)  as src_table,
+        cast(return_date         as varchar)  as return_date_str,
+        cast(order_id            as varchar)  as order_id,
+        cast(sku                 as varchar)  as sku,
+        cast(asin                as varchar)  as asin,
+        cast(fnsku               as varchar)  as fnsku,
+        cast(product_name        as varchar)  as product_name,
+        cast(quantity            as integer)  as quantity,
+        cast(fulfillment_center_id as varchar) as fulfillment_center_id,
+        cast(detailed_disposition as varchar) as detailed_disposition,
+        cast(reason              as varchar)  as reason,
+        cast(status              as varchar)  as status,
+        cast(license_plate_number as varchar) as license_plate_number,
+        cast(customer_comments   as varchar) as customer_comments,
+        cast(deal_purchase_date  as date)    as deal_purchase_date,
+        cast(deal_return_date    as date)    as deal_return_date,
+        -- 退货日期：优先 deal_return_date，回退 return_date_str 解析
+        coalesce(cast(deal_return_date as date),
+                 try_cast(return_date as date)) as return_date_dt,
+        cast(shop_code           as varchar)  as shop_code,
+        cast(deleted             as boolean)  as deleted,
+        cast(create_time         as timestamp) as create_time,
+        cast(last_modified_time  as timestamp) as last_modified_time,
+        cast(style               as varchar)  as style,
+        cast(color               as varchar)  as color,
+        cast(size                as varchar)  as size_code,
+        cast(three_class         as varchar)  as three_class,
+        cast(etl_loaded_at       as timestamp) as etl_loaded_at
+    from src
+)
+
+select * from renamed
+  );
+
+[0m02:15:47.819335 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.stg_day_sales"
+[0m02:15:47.820351 [debug] [Thread-1 (]: On model.returns_returns.stg_day_sales: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_day_sales"} */
+
+  
+  create view "lake"."returns_demo_staging"."stg_day_sales__dbt_tmp" as (
+    -- stg_day_sales：日销标准化
+-- 数据源：raw.day_sales_count（由 ingest_mysql.py 构建，已去重 + 派生 style_code）
+-- 款号字段：style_code
+
+with src as (
+    select * from "lake"."raw_returns_demo"."day_sales_count"
+),
+
+renamed as (
+    select
+        cast(src_id             as bigint)   as src_id,
+        cast(src_table          as varchar)  as src_table,
+        cast(sku                as varchar)  as sku,
+        cast(root_sku           as varchar)  as root_sku,
+        cast(new_sku_code       as varchar)  as new_sku_code,
+        cast(purchases_date     as date)    as purchases_date,
+        cast(purchases_number   as varchar)  as purchases_number,
+        cast(purchases_quantity as integer)  as purchases_quantity,
+        cast(return_quantity    as integer)  as return_quantity,
+        cast(style_code         as varchar)  as style_code,
+        cast(size_code          as varchar)  as size_code,
+        cast(color_code         as varchar)  as color_code,
+        cast(fabric_color       as varchar)  as fabric_color,
+        cast(fabric_type        as varchar)  as fabric_type,
+        cast(is_suit            as varchar)  as is_suit,
+        cast(three_class        as varchar)  as three_class,
+        cast(shop_code          as varchar)  as shop_code,
+        cast(deleted            as boolean)  as deleted,
+        cast(last_modified_time as timestamp) as last_modified_time,
+        cast(etl_loaded_at      as timestamp) as etl_loaded_at
+    from src
+)
+
+select * from renamed
+  );
+
+[0m02:15:47.887843 [debug] [Thread-2 (]: SQL status: OK in 0.068 seconds
+[0m02:15:47.888459 [debug] [Thread-1 (]: SQL status: OK in 0.068 seconds
+[0m02:15:47.897663 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.stg_return_report"
+[0m02:15:47.899114 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.stg_day_sales"
+[0m02:15:47.899404 [debug] [Thread-2 (]: On model.returns_returns.stg_return_report: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_return_report"} */
+alter view "lake"."returns_demo_staging"."stg_return_report" rename to "stg_return_report__dbt_backup"
+[0m02:15:47.899689 [debug] [Thread-1 (]: On model.returns_returns.stg_day_sales: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_day_sales"} */
+alter view "lake"."returns_demo_staging"."stg_day_sales" rename to "stg_day_sales__dbt_backup"
+[0m02:15:47.974854 [debug] [Thread-1 (]: SQL status: OK in 0.074 seconds
+[0m02:15:47.976763 [debug] [Thread-2 (]: SQL status: OK in 0.077 seconds
+[0m02:15:47.985902 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.stg_day_sales"
+[0m02:15:47.987200 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.stg_return_report"
+[0m02:15:47.987549 [debug] [Thread-1 (]: On model.returns_returns.stg_day_sales: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_day_sales"} */
+alter view "lake"."returns_demo_staging"."stg_day_sales__dbt_tmp" rename to "stg_day_sales"
+[0m02:15:47.987858 [debug] [Thread-2 (]: On model.returns_returns.stg_return_report: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_return_report"} */
+alter view "lake"."returns_demo_staging"."stg_return_report__dbt_tmp" rename to "stg_return_report"
+[0m02:15:48.054501 [debug] [Thread-1 (]: SQL status: OK in 0.066 seconds
+[0m02:15:48.056074 [debug] [Thread-2 (]: SQL status: OK in 0.068 seconds
+[0m02:15:48.075705 [debug] [Thread-1 (]: On model.returns_returns.stg_day_sales: COMMIT
+[0m02:15:48.077853 [debug] [Thread-2 (]: On model.returns_returns.stg_return_report: COMMIT
+[0m02:15:48.078207 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.stg_day_sales"
+[0m02:15:48.078512 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.stg_return_report"
+[0m02:15:48.078773 [debug] [Thread-1 (]: On model.returns_returns.stg_day_sales: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_day_sales"} */
+COMMIT
+[0m02:15:48.079016 [debug] [Thread-2 (]: On model.returns_returns.stg_return_report: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_return_report"} */
+COMMIT
+[0m02:15:48.153575 [debug] [Thread-1 (]: SQL status: OK in 0.074 seconds
+[0m02:15:48.159277 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.stg_day_sales"
+[0m02:15:48.159614 [debug] [Thread-1 (]: On model.returns_returns.stg_day_sales: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_day_sales"} */
+
+      drop view if exists "lake"."returns_demo_staging"."stg_day_sales__dbt_backup"
+    
+[0m02:15:48.257444 [debug] [Thread-1 (]: SQL status: OK in 0.097 seconds
+[0m02:15:48.265180 [debug] [Thread-1 (]: On model.returns_returns.stg_day_sales: Close
+[0m02:15:48.270289 [info ] [Thread-1 (]: 1 of 17 OK created sql view model returns_demo_staging.stg_day_sales ........... [[32mOK[0m in 0.61s]
+[0m02:15:48.270824 [debug] [Thread-1 (]: Finished running node model.returns_returns.stg_day_sales
+[0m02:15:48.271112 [debug] [Thread-1 (]: Began running node model.returns_returns.stg_sku_dim
+[0m02:15:48.271792 [info ] [Thread-1 (]: 3 of 17 START sql view model returns_demo_staging.stg_sku_dim .................. [RUN]
+[0m02:15:48.272579 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.returns_returns.stg_day_sales, now model.returns_returns.stg_sku_dim)
+[0m02:15:48.272895 [debug] [Thread-1 (]: Began compiling node model.returns_returns.stg_sku_dim
+[0m02:15:48.274388 [debug] [Thread-1 (]: Writing injected SQL for node "model.returns_returns.stg_sku_dim"
+[0m02:15:48.274804 [debug] [Thread-1 (]: Began executing node model.returns_returns.stg_sku_dim
+[0m02:15:48.277036 [debug] [Thread-1 (]: Writing runtime sql for node "model.returns_returns.stg_sku_dim"
+[0m02:15:48.277494 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.stg_sku_dim"
+[0m02:15:48.277751 [debug] [Thread-1 (]: On model.returns_returns.stg_sku_dim: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_sku_dim"} */
+BEGIN
+[0m02:15:48.277957 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m02:15:48.361935 [debug] [Thread-1 (]: SQL status: OK in 0.084 seconds
+[0m02:15:48.368415 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.stg_sku_dim"
+[0m02:15:48.369041 [debug] [Thread-1 (]: On model.returns_returns.stg_sku_dim: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_sku_dim"} */
+
+  
+  create view "lake"."returns_demo_staging"."stg_sku_dim__dbt_tmp" as (
+    -- stg_sku_dim：sku 维度标准化（直通，仅 cast）
+-- 数据源：raw.sku_dim（由 ingest_mysql.py 从 day_sales_count 派生，一行一 sku）
+
+with src as (
+    select * from "lake"."raw_returns_demo"."sku_dim"
+),
+
+renamed as (
+    select
+        cast(sku          as varchar) as sku,
+        cast(style_code   as varchar) as style_code,
+        cast(size_code    as varchar) as size_code,
+        cast(color_code   as varchar) as color_code,
+        cast(fabric_color as varchar) as fabric_color,
+        cast(fabric_type  as varchar) as fabric_type,
+        cast(is_suit      as varchar) as is_suit,
+        cast(three_class  as varchar) as three_class,
+        cast(root_sku     as varchar) as root_sku
+    from src
+)
+
+select * from renamed
+  );
+
+[0m02:15:48.445643 [debug] [Thread-2 (]: SQL status: OK in 0.366 seconds
+[0m02:15:48.449077 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.stg_return_report"
+[0m02:15:48.449375 [debug] [Thread-2 (]: On model.returns_returns.stg_return_report: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_return_report"} */
+
+      drop view if exists "lake"."returns_demo_staging"."stg_return_report__dbt_backup"
+    
+[0m02:15:48.454161 [debug] [Thread-1 (]: SQL status: OK in 0.085 seconds
+[0m02:15:48.457915 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.stg_sku_dim"
+[0m02:15:48.458184 [debug] [Thread-1 (]: On model.returns_returns.stg_sku_dim: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_sku_dim"} */
+alter view "lake"."returns_demo_staging"."stg_sku_dim" rename to "stg_sku_dim__dbt_backup"
+[0m02:15:48.526893 [debug] [Thread-1 (]: SQL status: OK in 0.068 seconds
+[0m02:15:48.536670 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.stg_sku_dim"
+[0m02:15:48.537218 [debug] [Thread-1 (]: On model.returns_returns.stg_sku_dim: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_sku_dim"} */
+alter view "lake"."returns_demo_staging"."stg_sku_dim__dbt_tmp" rename to "stg_sku_dim"
+[0m02:15:48.564166 [debug] [Thread-2 (]: SQL status: OK in 0.114 seconds
+[0m02:15:48.568638 [debug] [Thread-2 (]: On model.returns_returns.stg_return_report: Close
+[0m02:15:48.571737 [info ] [Thread-2 (]: 2 of 17 OK created sql view model returns_demo_staging.stg_return_report ....... [[32mOK[0m in 0.91s]
+[0m02:15:48.572206 [debug] [Thread-2 (]: Finished running node model.returns_returns.stg_return_report
+[0m02:15:48.572468 [debug] [Thread-2 (]: Began running node model.returns_returns.stg_style_class
+[0m02:15:48.572916 [info ] [Thread-2 (]: 4 of 17 START sql view model returns_demo_staging.stg_style_class .............. [RUN]
+[0m02:15:48.573432 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.returns_returns.stg_return_report, now model.returns_returns.stg_style_class)
+[0m02:15:48.573720 [debug] [Thread-2 (]: Began compiling node model.returns_returns.stg_style_class
+[0m02:15:48.575295 [debug] [Thread-2 (]: Writing injected SQL for node "model.returns_returns.stg_style_class"
+[0m02:15:48.575684 [debug] [Thread-2 (]: Began executing node model.returns_returns.stg_style_class
+[0m02:15:48.577745 [debug] [Thread-2 (]: Writing runtime sql for node "model.returns_returns.stg_style_class"
+[0m02:15:48.578143 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.stg_style_class"
+[0m02:15:48.578372 [debug] [Thread-2 (]: On model.returns_returns.stg_style_class: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_style_class"} */
+BEGIN
+[0m02:15:48.578570 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m02:15:48.600739 [debug] [Thread-1 (]: SQL status: OK in 0.063 seconds
+[0m02:15:48.604045 [debug] [Thread-1 (]: On model.returns_returns.stg_sku_dim: COMMIT
+[0m02:15:48.604347 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.stg_sku_dim"
+[0m02:15:48.604574 [debug] [Thread-1 (]: On model.returns_returns.stg_sku_dim: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_sku_dim"} */
+COMMIT
+[0m02:15:48.654969 [debug] [Thread-2 (]: SQL status: OK in 0.076 seconds
+[0m02:15:48.657146 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.stg_style_class"
+[0m02:15:48.657769 [debug] [Thread-2 (]: On model.returns_returns.stg_style_class: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_style_class"} */
+
+  
+  create view "lake"."returns_demo_staging"."stg_style_class__dbt_tmp" as (
+    -- stg_style_class：款号维度标准化（直通，仅 cast）
+-- 数据源：raw.style_class（由 ingest_mysql.py 从 biz_style_class 去重构建）
+
+with src as (
+    select * from "lake"."raw_returns_demo"."style_class"
+),
+
+renamed as (
+    select
+        cast(style_code as varchar) as style_code,
+        cast(is_do_good as varchar) as is_do_good
+    from src
+)
+
+select * from renamed
+  );
+
+[0m02:15:48.760461 [debug] [Thread-1 (]: SQL status: OK in 0.156 seconds
+[0m02:15:48.764240 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.stg_sku_dim"
+[0m02:15:48.764543 [debug] [Thread-1 (]: On model.returns_returns.stg_sku_dim: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_sku_dim"} */
+
+      drop view if exists "lake"."returns_demo_staging"."stg_sku_dim__dbt_backup"
+    
+[0m02:15:48.766053 [debug] [Thread-2 (]: SQL status: OK in 0.108 seconds
+[0m02:15:48.770324 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.stg_style_class"
+[0m02:15:48.770613 [debug] [Thread-2 (]: On model.returns_returns.stg_style_class: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_style_class"} */
+alter view "lake"."returns_demo_staging"."stg_style_class" rename to "stg_style_class__dbt_backup"
+[0m02:15:48.843604 [debug] [Thread-2 (]: SQL status: OK in 0.072 seconds
+[0m02:15:48.850883 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.stg_style_class"
+[0m02:15:48.851174 [debug] [Thread-2 (]: On model.returns_returns.stg_style_class: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_style_class"} */
+alter view "lake"."returns_demo_staging"."stg_style_class__dbt_tmp" rename to "stg_style_class"
+[0m02:15:48.875574 [debug] [Thread-1 (]: SQL status: OK in 0.111 seconds
+[0m02:15:48.880393 [debug] [Thread-1 (]: On model.returns_returns.stg_sku_dim: Close
+[0m02:15:48.883766 [info ] [Thread-1 (]: 3 of 17 OK created sql view model returns_demo_staging.stg_sku_dim ............. [[32mOK[0m in 0.61s]
+[0m02:15:48.884433 [debug] [Thread-1 (]: Finished running node model.returns_returns.stg_sku_dim
+[0m02:15:48.884774 [debug] [Thread-1 (]: Began running node seed.returns_returns.style_revision
+[0m02:15:48.885302 [info ] [Thread-1 (]: 5 of 17 START seed file returns_demo_seeds.style_revision ...................... [RUN]
+[0m02:15:48.885909 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.returns_returns.stg_sku_dim, now seed.returns_returns.style_revision)
+[0m02:15:48.886183 [debug] [Thread-1 (]: Began compiling node seed.returns_returns.style_revision
+[0m02:15:48.886417 [debug] [Thread-1 (]: Began executing node seed.returns_returns.style_revision
+[0m02:15:48.907456 [debug] [Thread-1 (]: Using limnos connection "seed.returns_returns.style_revision"
+[0m02:15:48.907835 [debug] [Thread-1 (]: On seed.returns_returns.style_revision: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "seed.returns_returns.style_revision"} */
+BEGIN
+[0m02:15:48.908081 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m02:15:48.912204 [debug] [Thread-2 (]: SQL status: OK in 0.061 seconds
+[0m02:15:48.915727 [debug] [Thread-2 (]: On model.returns_returns.stg_style_class: COMMIT
+[0m02:15:48.916074 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.stg_style_class"
+[0m02:15:48.916326 [debug] [Thread-2 (]: On model.returns_returns.stg_style_class: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_style_class"} */
+COMMIT
+[0m02:15:48.982409 [debug] [Thread-1 (]: SQL status: OK in 0.074 seconds
+[0m02:15:48.987778 [debug] [Thread-1 (]: Using limnos connection "seed.returns_returns.style_revision"
+[0m02:15:48.988470 [debug] [Thread-1 (]: On seed.returns_returns.style_revision: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "seed.returns_returns.style_revision"} */
+truncate table "lake"."returns_demo_seeds"."style_revision"
+[0m02:15:49.082986 [debug] [Thread-2 (]: SQL status: OK in 0.166 seconds
+[0m02:15:49.086456 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.stg_style_class"
+[0m02:15:49.086761 [debug] [Thread-2 (]: On model.returns_returns.stg_style_class: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_style_class"} */
+
+      drop view if exists "lake"."returns_demo_staging"."stg_style_class__dbt_backup"
+    
+[0m02:15:49.120668 [debug] [Thread-1 (]: SQL status: OK in 0.132 seconds
+[0m02:15:49.184857 [debug] [Thread-1 (]: Using limnos connection "seed.returns_returns.style_revision"
+[0m02:15:49.185260 [debug] [Thread-1 (]: On seed.returns_returns.style_revision: 
+          insert into "lake"."returns_demo_seeds"."style_revision" (style_code, revision_date, revision_action) values
+          (?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?),(?,?,?...
+[0m02:15:49.185658 [debug] [Thread-2 (]: SQL status: OK in 0.099 seconds
+[0m02:15:49.188657 [debug] [Thread-2 (]: On model.returns_returns.stg_style_class: Close
+[0m02:15:49.191630 [info ] [Thread-2 (]: 4 of 17 OK created sql view model returns_demo_staging.stg_style_class ......... [[32mOK[0m in 0.62s]
+[0m02:15:49.192228 [debug] [Thread-2 (]: Finished running node model.returns_returns.stg_style_class
+[0m02:15:49.192528 [debug] [Thread-2 (]: Began running node test.returns_returns.not_null_stg_day_sales_purchases_date.c7e483497c
+[0m02:15:49.192789 [info ] [Thread-2 (]: 6 of 17 START test not_null_stg_day_sales_purchases_date ....................... [RUN]
+[0m02:15:49.193381 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.returns_returns.stg_style_class, now test.returns_returns.not_null_stg_day_sales_purchases_date.c7e483497c)
+[0m02:15:49.193705 [debug] [Thread-2 (]: Began compiling node test.returns_returns.not_null_stg_day_sales_purchases_date.c7e483497c
+[0m02:15:49.204845 [debug] [Thread-2 (]: Writing injected SQL for node "test.returns_returns.not_null_stg_day_sales_purchases_date.c7e483497c"
+[0m02:15:49.205356 [debug] [Thread-2 (]: Began executing node test.returns_returns.not_null_stg_day_sales_purchases_date.c7e483497c
+[0m02:15:49.218333 [debug] [Thread-2 (]: Writing runtime sql for node "test.returns_returns.not_null_stg_day_sales_purchases_date.c7e483497c"
+[0m02:15:49.218855 [debug] [Thread-2 (]: Using limnos connection "test.returns_returns.not_null_stg_day_sales_purchases_date.c7e483497c"
+[0m02:15:49.219111 [debug] [Thread-2 (]: On test.returns_returns.not_null_stg_day_sales_purchases_date.c7e483497c: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "test.returns_returns.not_null_stg_day_sales_purchases_date.c7e483497c"} */
+BEGIN
+[0m02:15:49.219372 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m02:15:49.275951 [debug] [Thread-1 (]: SQL status: OK in 0.090 seconds
+[0m02:15:49.283326 [debug] [Thread-1 (]: Writing runtime SQL for node "seed.returns_returns.style_revision"
+[0m02:15:49.284733 [debug] [Thread-1 (]: On seed.returns_returns.style_revision: COMMIT
+[0m02:15:49.285065 [debug] [Thread-1 (]: Using limnos connection "seed.returns_returns.style_revision"
+[0m02:15:49.285299 [debug] [Thread-1 (]: On seed.returns_returns.style_revision: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "seed.returns_returns.style_revision"} */
+COMMIT
+[0m02:15:49.290250 [debug] [Thread-2 (]: SQL status: OK in 0.071 seconds
+[0m02:15:49.292502 [debug] [Thread-2 (]: Using limnos connection "test.returns_returns.not_null_stg_day_sales_purchases_date.c7e483497c"
+[0m02:15:49.292865 [debug] [Thread-2 (]: On test.returns_returns.not_null_stg_day_sales_purchases_date.c7e483497c: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "test.returns_returns.not_null_stg_day_sales_purchases_date.c7e483497c"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select purchases_date
+from "lake"."returns_demo_staging"."stg_day_sales"
+where purchases_date is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m02:15:49.369177 [debug] [Thread-2 (]: SQL status: OK in 0.076 seconds
+[0m02:15:49.373821 [debug] [Thread-2 (]: On test.returns_returns.not_null_stg_day_sales_purchases_date.c7e483497c: ROLLBACK
+[0m02:15:49.463547 [debug] [Thread-2 (]: On test.returns_returns.not_null_stg_day_sales_purchases_date.c7e483497c: Close
+[0m02:15:49.470278 [info ] [Thread-2 (]: 6 of 17 PASS not_null_stg_day_sales_purchases_date ............................. [[32mPASS[0m in 0.28s]
+[0m02:15:49.471178 [debug] [Thread-2 (]: Finished running node test.returns_returns.not_null_stg_day_sales_purchases_date.c7e483497c
+[0m02:15:49.471787 [debug] [Thread-2 (]: Began running node test.returns_returns.not_null_stg_day_sales_sku.f608e831f4
+[0m02:15:49.472353 [info ] [Thread-2 (]: 7 of 17 START test not_null_stg_day_sales_sku .................................. [RUN]
+[0m02:15:49.472923 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.returns_returns.not_null_stg_day_sales_purchases_date.c7e483497c, now test.returns_returns.not_null_stg_day_sales_sku.f608e831f4)
+[0m02:15:49.473329 [debug] [Thread-2 (]: Began compiling node test.returns_returns.not_null_stg_day_sales_sku.f608e831f4
+[0m02:15:49.479584 [debug] [Thread-2 (]: Writing injected SQL for node "test.returns_returns.not_null_stg_day_sales_sku.f608e831f4"
+[0m02:15:49.480073 [debug] [Thread-2 (]: Began executing node test.returns_returns.not_null_stg_day_sales_sku.f608e831f4
+[0m02:15:49.481469 [debug] [Thread-2 (]: Writing runtime sql for node "test.returns_returns.not_null_stg_day_sales_sku.f608e831f4"
+[0m02:15:49.481906 [debug] [Thread-2 (]: Using limnos connection "test.returns_returns.not_null_stg_day_sales_sku.f608e831f4"
+[0m02:15:49.482153 [debug] [Thread-2 (]: On test.returns_returns.not_null_stg_day_sales_sku.f608e831f4: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "test.returns_returns.not_null_stg_day_sales_sku.f608e831f4"} */
+BEGIN
+[0m02:15:49.482356 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m02:15:49.490365 [debug] [Thread-1 (]: SQL status: OK in 0.205 seconds
+[0m02:15:49.493623 [debug] [Thread-1 (]: On seed.returns_returns.style_revision: Close
+[0m02:15:49.496797 [info ] [Thread-1 (]: 5 of 17 OK loaded seed file returns_demo_seeds.style_revision .................. [[32mINSERT 138[0m in 0.61s]
+[0m02:15:49.497352 [debug] [Thread-1 (]: Finished running node seed.returns_returns.style_revision
+[0m02:15:49.497748 [debug] [Thread-1 (]: Began running node test.returns_returns.not_null_stg_return_report_order_id.2993049643
+[0m02:15:49.498163 [info ] [Thread-1 (]: 8 of 17 START test not_null_stg_return_report_order_id ......................... [RUN]
+[0m02:15:49.498778 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly seed.returns_returns.style_revision, now test.returns_returns.not_null_stg_return_report_order_id.2993049643)
+[0m02:15:49.499102 [debug] [Thread-1 (]: Began compiling node test.returns_returns.not_null_stg_return_report_order_id.2993049643
+[0m02:15:49.505225 [debug] [Thread-1 (]: Writing injected SQL for node "test.returns_returns.not_null_stg_return_report_order_id.2993049643"
+[0m02:15:49.505781 [debug] [Thread-1 (]: Began executing node test.returns_returns.not_null_stg_return_report_order_id.2993049643
+[0m02:15:49.507201 [debug] [Thread-1 (]: Writing runtime sql for node "test.returns_returns.not_null_stg_return_report_order_id.2993049643"
+[0m02:15:49.507819 [debug] [Thread-1 (]: Using limnos connection "test.returns_returns.not_null_stg_return_report_order_id.2993049643"
+[0m02:15:49.508071 [debug] [Thread-1 (]: On test.returns_returns.not_null_stg_return_report_order_id.2993049643: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "test.returns_returns.not_null_stg_return_report_order_id.2993049643"} */
+BEGIN
+[0m02:15:49.508279 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m02:15:49.553858 [debug] [Thread-2 (]: SQL status: OK in 0.071 seconds
+[0m02:15:49.557045 [debug] [Thread-2 (]: Using limnos connection "test.returns_returns.not_null_stg_day_sales_sku.f608e831f4"
+[0m02:15:49.557573 [debug] [Thread-2 (]: On test.returns_returns.not_null_stg_day_sales_sku.f608e831f4: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "test.returns_returns.not_null_stg_day_sales_sku.f608e831f4"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select sku
+from "lake"."returns_demo_staging"."stg_day_sales"
+where sku is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m02:15:49.577267 [debug] [Thread-1 (]: SQL status: OK in 0.069 seconds
+[0m02:15:49.580330 [debug] [Thread-1 (]: Using limnos connection "test.returns_returns.not_null_stg_return_report_order_id.2993049643"
+[0m02:15:49.580994 [debug] [Thread-1 (]: On test.returns_returns.not_null_stg_return_report_order_id.2993049643: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "test.returns_returns.not_null_stg_return_report_order_id.2993049643"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select order_id
+from "lake"."returns_demo_staging"."stg_return_report"
+where order_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m02:15:49.581558 [debug] [Thread-2 (]: SQL status: OK in 0.024 seconds
+[0m02:15:49.585223 [debug] [Thread-2 (]: On test.returns_returns.not_null_stg_day_sales_sku.f608e831f4: ROLLBACK
+[0m02:15:49.606261 [debug] [Thread-1 (]: SQL status: OK in 0.024 seconds
+[0m02:15:49.609392 [debug] [Thread-1 (]: On test.returns_returns.not_null_stg_return_report_order_id.2993049643: ROLLBACK
+[0m02:15:49.652606 [debug] [Thread-2 (]: On test.returns_returns.not_null_stg_day_sales_sku.f608e831f4: Close
+[0m02:15:49.657356 [info ] [Thread-2 (]: 7 of 17 PASS not_null_stg_day_sales_sku ........................................ [[32mPASS[0m in 0.18s]
+[0m02:15:49.657905 [debug] [Thread-2 (]: Finished running node test.returns_returns.not_null_stg_day_sales_sku.f608e831f4
+[0m02:15:49.658385 [debug] [Thread-2 (]: Began running node test.returns_returns.not_null_stg_return_report_sku.3b1cb9e98e
+[0m02:15:49.659041 [info ] [Thread-2 (]: 9 of 17 START test not_null_stg_return_report_sku .............................. [RUN]
+[0m02:15:49.659961 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.returns_returns.not_null_stg_day_sales_sku.f608e831f4, now test.returns_returns.not_null_stg_return_report_sku.3b1cb9e98e)
+[0m02:15:49.660619 [debug] [Thread-2 (]: Began compiling node test.returns_returns.not_null_stg_return_report_sku.3b1cb9e98e
+[0m02:15:49.667740 [debug] [Thread-2 (]: Writing injected SQL for node "test.returns_returns.not_null_stg_return_report_sku.3b1cb9e98e"
+[0m02:15:49.668333 [debug] [Thread-2 (]: Began executing node test.returns_returns.not_null_stg_return_report_sku.3b1cb9e98e
+[0m02:15:49.669986 [debug] [Thread-2 (]: Writing runtime sql for node "test.returns_returns.not_null_stg_return_report_sku.3b1cb9e98e"
+[0m02:15:49.670537 [debug] [Thread-2 (]: Using limnos connection "test.returns_returns.not_null_stg_return_report_sku.3b1cb9e98e"
+[0m02:15:49.670869 [debug] [Thread-2 (]: On test.returns_returns.not_null_stg_return_report_sku.3b1cb9e98e: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "test.returns_returns.not_null_stg_return_report_sku.3b1cb9e98e"} */
+BEGIN
+[0m02:15:49.671118 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m02:15:49.676129 [debug] [Thread-1 (]: On test.returns_returns.not_null_stg_return_report_order_id.2993049643: Close
+[0m02:15:49.679403 [info ] [Thread-1 (]: 8 of 17 PASS not_null_stg_return_report_order_id ............................... [[32mPASS[0m in 0.18s]
+[0m02:15:49.680063 [debug] [Thread-1 (]: Finished running node test.returns_returns.not_null_stg_return_report_order_id.2993049643
+[0m02:15:49.680486 [debug] [Thread-1 (]: Began running node test.returns_returns.not_null_stg_sku_dim_sku.4e1472bc57
+[0m02:15:49.680931 [info ] [Thread-1 (]: 10 of 17 START test not_null_stg_sku_dim_sku ................................... [RUN]
+[0m02:15:49.681325 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.returns_returns.not_null_stg_return_report_order_id.2993049643, now test.returns_returns.not_null_stg_sku_dim_sku.4e1472bc57)
+[0m02:15:49.681597 [debug] [Thread-1 (]: Began compiling node test.returns_returns.not_null_stg_sku_dim_sku.4e1472bc57
+[0m02:15:49.686995 [debug] [Thread-1 (]: Writing injected SQL for node "test.returns_returns.not_null_stg_sku_dim_sku.4e1472bc57"
+[0m02:15:49.687503 [debug] [Thread-1 (]: Began executing node test.returns_returns.not_null_stg_sku_dim_sku.4e1472bc57
+[0m02:15:49.688713 [debug] [Thread-1 (]: Writing runtime sql for node "test.returns_returns.not_null_stg_sku_dim_sku.4e1472bc57"
+[0m02:15:49.689097 [debug] [Thread-1 (]: Using limnos connection "test.returns_returns.not_null_stg_sku_dim_sku.4e1472bc57"
+[0m02:15:49.689329 [debug] [Thread-1 (]: On test.returns_returns.not_null_stg_sku_dim_sku.4e1472bc57: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "test.returns_returns.not_null_stg_sku_dim_sku.4e1472bc57"} */
+BEGIN
+[0m02:15:49.689551 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m02:15:49.741709 [debug] [Thread-2 (]: SQL status: OK in 0.070 seconds
+[0m02:15:49.744281 [debug] [Thread-2 (]: Using limnos connection "test.returns_returns.not_null_stg_return_report_sku.3b1cb9e98e"
+[0m02:15:49.744599 [debug] [Thread-2 (]: On test.returns_returns.not_null_stg_return_report_sku.3b1cb9e98e: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "test.returns_returns.not_null_stg_return_report_sku.3b1cb9e98e"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select sku
+from "lake"."returns_demo_staging"."stg_return_report"
+where sku is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m02:15:49.764398 [debug] [Thread-1 (]: SQL status: OK in 0.075 seconds
+[0m02:15:49.767026 [debug] [Thread-1 (]: Using limnos connection "test.returns_returns.not_null_stg_sku_dim_sku.4e1472bc57"
+[0m02:15:49.767472 [debug] [Thread-1 (]: On test.returns_returns.not_null_stg_sku_dim_sku.4e1472bc57: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "test.returns_returns.not_null_stg_sku_dim_sku.4e1472bc57"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select sku
+from "lake"."returns_demo_staging"."stg_sku_dim"
+where sku is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m02:15:49.770265 [debug] [Thread-2 (]: SQL status: OK in 0.025 seconds
+[0m02:15:49.774286 [debug] [Thread-2 (]: On test.returns_returns.not_null_stg_return_report_sku.3b1cb9e98e: ROLLBACK
+[0m02:15:49.783572 [debug] [Thread-1 (]: SQL status: OK in 0.016 seconds
+[0m02:15:49.786481 [debug] [Thread-1 (]: On test.returns_returns.not_null_stg_sku_dim_sku.4e1472bc57: ROLLBACK
+[0m02:15:49.845456 [debug] [Thread-2 (]: On test.returns_returns.not_null_stg_return_report_sku.3b1cb9e98e: Close
+[0m02:15:49.851158 [info ] [Thread-2 (]: 9 of 17 PASS not_null_stg_return_report_sku .................................... [[32mPASS[0m in 0.19s]
+[0m02:15:49.852762 [debug] [Thread-2 (]: Finished running node test.returns_returns.not_null_stg_return_report_sku.3b1cb9e98e
+[0m02:15:49.853038 [debug] [Thread-2 (]: Began running node test.returns_returns.unique_stg_sku_dim_sku.0ad7ffd8c4
+[0m02:15:49.853740 [info ] [Thread-2 (]: 11 of 17 START test unique_stg_sku_dim_sku ..................................... [RUN]
+[0m02:15:49.854411 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.returns_returns.not_null_stg_return_report_sku.3b1cb9e98e, now test.returns_returns.unique_stg_sku_dim_sku.0ad7ffd8c4)
+[0m02:15:49.854805 [debug] [Thread-2 (]: Began compiling node test.returns_returns.unique_stg_sku_dim_sku.0ad7ffd8c4
+[0m02:15:49.866579 [debug] [Thread-2 (]: Writing injected SQL for node "test.returns_returns.unique_stg_sku_dim_sku.0ad7ffd8c4"
+[0m02:15:49.867634 [debug] [Thread-2 (]: Began executing node test.returns_returns.unique_stg_sku_dim_sku.0ad7ffd8c4
+[0m02:15:49.869491 [debug] [Thread-2 (]: Writing runtime sql for node "test.returns_returns.unique_stg_sku_dim_sku.0ad7ffd8c4"
+[0m02:15:49.870105 [debug] [Thread-2 (]: Using limnos connection "test.returns_returns.unique_stg_sku_dim_sku.0ad7ffd8c4"
+[0m02:15:49.870445 [debug] [Thread-2 (]: On test.returns_returns.unique_stg_sku_dim_sku.0ad7ffd8c4: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "test.returns_returns.unique_stg_sku_dim_sku.0ad7ffd8c4"} */
+BEGIN
+[0m02:15:49.870827 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m02:15:49.872051 [debug] [Thread-1 (]: On test.returns_returns.not_null_stg_sku_dim_sku.4e1472bc57: Close
+[0m02:15:49.875444 [info ] [Thread-1 (]: 10 of 17 PASS not_null_stg_sku_dim_sku ......................................... [[32mPASS[0m in 0.19s]
+[0m02:15:49.876055 [debug] [Thread-1 (]: Finished running node test.returns_returns.not_null_stg_sku_dim_sku.4e1472bc57
+[0m02:15:49.876445 [debug] [Thread-1 (]: Began running node test.returns_returns.not_null_stg_style_class_style_code.2eb64be757
+[0m02:15:49.876900 [info ] [Thread-1 (]: 12 of 17 START test not_null_stg_style_class_style_code ........................ [RUN]
+[0m02:15:49.877551 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.returns_returns.not_null_stg_sku_dim_sku.4e1472bc57, now test.returns_returns.not_null_stg_style_class_style_code.2eb64be757)
+[0m02:15:49.877848 [debug] [Thread-1 (]: Began compiling node test.returns_returns.not_null_stg_style_class_style_code.2eb64be757
+[0m02:15:49.883885 [debug] [Thread-1 (]: Writing injected SQL for node "test.returns_returns.not_null_stg_style_class_style_code.2eb64be757"
+[0m02:15:49.884407 [debug] [Thread-1 (]: Began executing node test.returns_returns.not_null_stg_style_class_style_code.2eb64be757
+[0m02:15:49.885721 [debug] [Thread-1 (]: Writing runtime sql for node "test.returns_returns.not_null_stg_style_class_style_code.2eb64be757"
+[0m02:15:49.886154 [debug] [Thread-1 (]: Using limnos connection "test.returns_returns.not_null_stg_style_class_style_code.2eb64be757"
+[0m02:15:49.886389 [debug] [Thread-1 (]: On test.returns_returns.not_null_stg_style_class_style_code.2eb64be757: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "test.returns_returns.not_null_stg_style_class_style_code.2eb64be757"} */
+BEGIN
+[0m02:15:49.886586 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m02:15:49.940296 [debug] [Thread-2 (]: SQL status: OK in 0.069 seconds
+[0m02:15:49.942432 [debug] [Thread-2 (]: Using limnos connection "test.returns_returns.unique_stg_sku_dim_sku.0ad7ffd8c4"
+[0m02:15:49.942828 [debug] [Thread-2 (]: On test.returns_returns.unique_stg_sku_dim_sku.0ad7ffd8c4: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "test.returns_returns.unique_stg_sku_dim_sku.0ad7ffd8c4"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    sku as unique_field,
+    count(*) as n_records
+
+from "lake"."returns_demo_staging"."stg_sku_dim"
+where sku is not null
+group by sku
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m02:15:49.958902 [debug] [Thread-1 (]: SQL status: OK in 0.072 seconds
+[0m02:15:49.964433 [debug] [Thread-1 (]: Using limnos connection "test.returns_returns.not_null_stg_style_class_style_code.2eb64be757"
+[0m02:15:49.965130 [debug] [Thread-1 (]: On test.returns_returns.not_null_stg_style_class_style_code.2eb64be757: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "test.returns_returns.not_null_stg_style_class_style_code.2eb64be757"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select style_code
+from "lake"."returns_demo_staging"."stg_style_class"
+where style_code is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m02:15:49.982055 [debug] [Thread-1 (]: SQL status: OK in 0.016 seconds
+[0m02:15:49.985424 [debug] [Thread-1 (]: On test.returns_returns.not_null_stg_style_class_style_code.2eb64be757: ROLLBACK
+[0m02:15:49.996945 [debug] [Thread-2 (]: SQL status: OK in 0.054 seconds
+[0m02:15:50.000034 [debug] [Thread-2 (]: On test.returns_returns.unique_stg_sku_dim_sku.0ad7ffd8c4: ROLLBACK
+[0m02:15:50.050581 [debug] [Thread-1 (]: On test.returns_returns.not_null_stg_style_class_style_code.2eb64be757: Close
+[0m02:15:50.055728 [info ] [Thread-1 (]: 12 of 17 PASS not_null_stg_style_class_style_code .............................. [[32mPASS[0m in 0.18s]
+[0m02:15:50.057157 [debug] [Thread-1 (]: Finished running node test.returns_returns.not_null_stg_style_class_style_code.2eb64be757
+[0m02:15:50.057729 [debug] [Thread-1 (]: Began running node test.returns_returns.unique_stg_style_class_style_code.da9c68b4e2
+[0m02:15:50.058091 [info ] [Thread-1 (]: 13 of 17 START test unique_stg_style_class_style_code .......................... [RUN]
+[0m02:15:50.058480 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.returns_returns.not_null_stg_style_class_style_code.2eb64be757, now test.returns_returns.unique_stg_style_class_style_code.da9c68b4e2)
+[0m02:15:50.058776 [debug] [Thread-1 (]: Began compiling node test.returns_returns.unique_stg_style_class_style_code.da9c68b4e2
+[0m02:15:50.069362 [debug] [Thread-1 (]: Writing injected SQL for node "test.returns_returns.unique_stg_style_class_style_code.da9c68b4e2"
+[0m02:15:50.070303 [debug] [Thread-1 (]: Began executing node test.returns_returns.unique_stg_style_class_style_code.da9c68b4e2
+[0m02:15:50.073240 [debug] [Thread-1 (]: Writing runtime sql for node "test.returns_returns.unique_stg_style_class_style_code.da9c68b4e2"
+[0m02:15:50.073822 [debug] [Thread-2 (]: On test.returns_returns.unique_stg_sku_dim_sku.0ad7ffd8c4: Close
+[0m02:15:50.074719 [debug] [Thread-1 (]: Using limnos connection "test.returns_returns.unique_stg_style_class_style_code.da9c68b4e2"
+[0m02:15:50.075138 [debug] [Thread-1 (]: On test.returns_returns.unique_stg_style_class_style_code.da9c68b4e2: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "test.returns_returns.unique_stg_style_class_style_code.da9c68b4e2"} */
+BEGIN
+[0m02:15:50.075527 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m02:15:50.077744 [info ] [Thread-2 (]: 11 of 17 PASS unique_stg_sku_dim_sku ........................................... [[32mPASS[0m in 0.22s]
+[0m02:15:50.078581 [debug] [Thread-2 (]: Finished running node test.returns_returns.unique_stg_sku_dim_sku.0ad7ffd8c4
+[0m02:15:50.079001 [debug] [Thread-2 (]: Began running node model.returns_returns.stg_style_revision
+[0m02:15:50.079601 [info ] [Thread-2 (]: 14 of 17 START sql view model returns_demo_staging.stg_style_revision .......... [RUN]
+[0m02:15:50.080247 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.returns_returns.unique_stg_sku_dim_sku.0ad7ffd8c4, now model.returns_returns.stg_style_revision)
+[0m02:15:50.080662 [debug] [Thread-2 (]: Began compiling node model.returns_returns.stg_style_revision
+[0m02:15:50.082507 [debug] [Thread-2 (]: Writing injected SQL for node "model.returns_returns.stg_style_revision"
+[0m02:15:50.083223 [debug] [Thread-2 (]: Began executing node model.returns_returns.stg_style_revision
+[0m02:15:50.085963 [debug] [Thread-2 (]: Writing runtime sql for node "model.returns_returns.stg_style_revision"
+[0m02:15:50.086525 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.stg_style_revision"
+[0m02:15:50.086796 [debug] [Thread-2 (]: On model.returns_returns.stg_style_revision: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_style_revision"} */
+BEGIN
+[0m02:15:50.087123 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m02:15:50.147110 [debug] [Thread-1 (]: SQL status: OK in 0.072 seconds
+[0m02:15:50.151165 [debug] [Thread-1 (]: Using limnos connection "test.returns_returns.unique_stg_style_class_style_code.da9c68b4e2"
+[0m02:15:50.152013 [debug] [Thread-1 (]: On test.returns_returns.unique_stg_style_class_style_code.da9c68b4e2: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "test.returns_returns.unique_stg_style_class_style_code.da9c68b4e2"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    style_code as unique_field,
+    count(*) as n_records
+
+from "lake"."returns_demo_staging"."stg_style_class"
+where style_code is not null
+group by style_code
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m02:15:50.158443 [debug] [Thread-2 (]: SQL status: OK in 0.071 seconds
+[0m02:15:50.162971 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.stg_style_revision"
+[0m02:15:50.163697 [debug] [Thread-2 (]: On model.returns_returns.stg_style_revision: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_style_revision"} */
+
+  
+  create view "lake"."returns_demo_staging"."stg_style_revision__dbt_tmp" as (
+    -- stg_style_revision：款式改版记录标准化
+-- 数据源：dbt_returns/seeds/style_revision.csv（人工维护，不入数据库）
+-- 由 dbt seed 加载为 seeds.style_revision 表
+
+with src as (
+    select * from "lake"."returns_demo_seeds"."style_revision"
+),
+
+renamed as (
+    select
+        cast(style_code as varchar)        as style_code,
+        cast(revision_date as date)         as revision_date,
+        cast(revision_action as varchar)    as revision_action
+    from src
+    where style_code is not null
+      and style_code not like 'EXAMPLE-%'   -- 过滤示例行
+)
+
+select * from renamed
+  );
+
+[0m02:15:50.202495 [debug] [Thread-1 (]: SQL status: OK in 0.050 seconds
+[0m02:15:50.205691 [debug] [Thread-1 (]: On test.returns_returns.unique_stg_style_class_style_code.da9c68b4e2: ROLLBACK
+[0m02:15:50.230005 [debug] [Thread-2 (]: SQL status: OK in 0.066 seconds
+[0m02:15:50.235145 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.stg_style_revision"
+[0m02:15:50.235495 [debug] [Thread-2 (]: On model.returns_returns.stg_style_revision: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_style_revision"} */
+alter view "lake"."returns_demo_staging"."stg_style_revision" rename to "stg_style_revision__dbt_backup"
+[0m02:15:50.271817 [debug] [Thread-1 (]: On test.returns_returns.unique_stg_style_class_style_code.da9c68b4e2: Close
+[0m02:15:50.274398 [info ] [Thread-1 (]: 13 of 17 PASS unique_stg_style_class_style_code ................................ [[32mPASS[0m in 0.22s]
+[0m02:15:50.274884 [debug] [Thread-1 (]: Finished running node test.returns_returns.unique_stg_style_class_style_code.da9c68b4e2
+[0m02:15:50.275413 [debug] [Thread-1 (]: Began running node model.returns_returns.int_return_joined
+[0m02:15:50.275785 [info ] [Thread-1 (]: 15 of 17 START sql view model returns_demo_intermediate.int_return_joined ...... [RUN]
+[0m02:15:50.276112 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.returns_returns.unique_stg_style_class_style_code.da9c68b4e2, now model.returns_returns.int_return_joined)
+[0m02:15:50.276335 [debug] [Thread-1 (]: Began compiling node model.returns_returns.int_return_joined
+[0m02:15:50.277892 [debug] [Thread-1 (]: Writing injected SQL for node "model.returns_returns.int_return_joined"
+[0m02:15:50.278283 [debug] [Thread-1 (]: Began executing node model.returns_returns.int_return_joined
+[0m02:15:50.280810 [debug] [Thread-1 (]: Writing runtime sql for node "model.returns_returns.int_return_joined"
+[0m02:15:50.281425 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.int_return_joined"
+[0m02:15:50.281749 [debug] [Thread-1 (]: On model.returns_returns.int_return_joined: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.int_return_joined"} */
+BEGIN
+[0m02:15:50.282117 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m02:15:50.296566 [debug] [Thread-2 (]: SQL status: OK in 0.061 seconds
+[0m02:15:50.301313 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.stg_style_revision"
+[0m02:15:50.301631 [debug] [Thread-2 (]: On model.returns_returns.stg_style_revision: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_style_revision"} */
+alter view "lake"."returns_demo_staging"."stg_style_revision__dbt_tmp" rename to "stg_style_revision"
+[0m02:15:50.348851 [debug] [Thread-1 (]: SQL status: OK in 0.067 seconds
+[0m02:15:50.351086 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.int_return_joined"
+[0m02:15:50.351502 [debug] [Thread-1 (]: On model.returns_returns.int_return_joined: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.int_return_joined"} */
+
+  
+  create view "lake"."returns_demo_intermediate"."int_return_joined__dbt_tmp" as (
+    -- int_return_joined：退货明细宽表（简化版，不含改版 ASOF）
+-- 一行一退货明细，附 is_do_good（款号是否 do_good）
+-- 来源：stg_return_report LEFT JOIN stg_style_class ON style = style_code
+-- 改版上下文（最近一次改版）按方案 A 暂不做，后续如需可在看板层直接 join style_revision
+
+with r as (
+    select * from "lake"."returns_demo_staging"."stg_return_report"
+),
+
+sc as (
+    select * from "lake"."returns_demo_staging"."stg_style_class"
+),
+
+joined as (
+    select
+        r.src_id,
+        r.src_table,
+        r.return_date_str,
+        r.return_date_dt,
+        r.order_id,
+        r.sku,
+        r.asin,
+        r.fnsku,
+        r.product_name,
+        r.quantity,
+        r.fulfillment_center_id,
+        r.detailed_disposition,
+        r.reason,
+        r.status,
+        r.license_plate_number,
+        r.customer_comments,
+        r.deal_purchase_date,
+        r.deal_return_date,
+        r.shop_code,
+        r.deleted,
+        r.create_time,
+        r.last_modified_time,
+        r.style,
+        r.color,
+        r.size_code,
+        r.three_class,
+        sc.is_do_good
+    from r
+    left join sc on r.style = sc.style_code
+)
+
+select * from joined
+  );
+
+[0m02:15:50.361865 [debug] [Thread-2 (]: SQL status: OK in 0.060 seconds
+[0m02:15:50.365004 [debug] [Thread-2 (]: On model.returns_returns.stg_style_revision: COMMIT
+[0m02:15:50.365314 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.stg_style_revision"
+[0m02:15:50.365536 [debug] [Thread-2 (]: On model.returns_returns.stg_style_revision: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_style_revision"} */
+COMMIT
+[0m02:15:50.414811 [debug] [Thread-1 (]: SQL status: OK in 0.063 seconds
+[0m02:15:50.418679 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.int_return_joined"
+[0m02:15:50.418959 [debug] [Thread-1 (]: On model.returns_returns.int_return_joined: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.int_return_joined"} */
+alter view "lake"."returns_demo_intermediate"."int_return_joined" rename to "int_return_joined__dbt_backup"
+[0m02:15:50.486763 [debug] [Thread-1 (]: SQL status: OK in 0.067 seconds
+[0m02:15:50.492197 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.int_return_joined"
+[0m02:15:50.492661 [debug] [Thread-1 (]: On model.returns_returns.int_return_joined: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.int_return_joined"} */
+alter view "lake"."returns_demo_intermediate"."int_return_joined__dbt_tmp" rename to "int_return_joined"
+[0m02:15:50.528218 [debug] [Thread-2 (]: SQL status: OK in 0.162 seconds
+[0m02:15:50.532932 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.stg_style_revision"
+[0m02:15:50.533354 [debug] [Thread-2 (]: On model.returns_returns.stg_style_revision: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.stg_style_revision"} */
+
+      drop view if exists "lake"."returns_demo_staging"."stg_style_revision__dbt_backup"
+    
+[0m02:15:50.555115 [debug] [Thread-1 (]: SQL status: OK in 0.062 seconds
+[0m02:15:50.559582 [debug] [Thread-1 (]: On model.returns_returns.int_return_joined: COMMIT
+[0m02:15:50.560056 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.int_return_joined"
+[0m02:15:50.560435 [debug] [Thread-1 (]: On model.returns_returns.int_return_joined: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.int_return_joined"} */
+COMMIT
+[0m02:15:50.623678 [debug] [Thread-2 (]: SQL status: OK in 0.090 seconds
+[0m02:15:50.627118 [debug] [Thread-2 (]: On model.returns_returns.stg_style_revision: Close
+[0m02:15:50.630496 [info ] [Thread-2 (]: 14 of 17 OK created sql view model returns_demo_staging.stg_style_revision ..... [[32mOK[0m in 0.55s]
+[0m02:15:50.631025 [debug] [Thread-2 (]: Finished running node model.returns_returns.stg_style_revision
+[0m02:15:50.738893 [debug] [Thread-1 (]: SQL status: OK in 0.178 seconds
+[0m02:15:50.742394 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.int_return_joined"
+[0m02:15:50.742688 [debug] [Thread-1 (]: On model.returns_returns.int_return_joined: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.int_return_joined"} */
+
+      drop view if exists "lake"."returns_demo_intermediate"."int_return_joined__dbt_backup"
+    
+[0m02:15:50.838222 [debug] [Thread-1 (]: SQL status: OK in 0.095 seconds
+[0m02:15:50.841547 [debug] [Thread-1 (]: On model.returns_returns.int_return_joined: Close
+[0m02:15:50.845908 [info ] [Thread-1 (]: 15 of 17 OK created sql view model returns_demo_intermediate.int_return_joined . [[32mOK[0m in 0.57s]
+[0m02:15:50.846406 [debug] [Thread-1 (]: Finished running node model.returns_returns.int_return_joined
+[0m02:15:50.847512 [debug] [Thread-2 (]: Began running node model.returns_returns.mart_return_rate
+[0m02:15:50.847836 [debug] [Thread-1 (]: Began running node model.returns_returns.mart_returns_summary
+[0m02:15:50.848218 [info ] [Thread-2 (]: 16 of 17 START sql table model returns_demo_marts.mart_return_rate ............. [RUN]
+[0m02:15:50.849008 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.returns_returns.stg_style_revision, now model.returns_returns.mart_return_rate)
+[0m02:15:50.848597 [info ] [Thread-1 (]: 17 of 17 START sql table model returns_demo_marts.mart_returns_summary ......... [RUN]
+[0m02:15:50.849354 [debug] [Thread-2 (]: Began compiling node model.returns_returns.mart_return_rate
+[0m02:15:50.849688 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.returns_returns.int_return_joined, now model.returns_returns.mart_returns_summary)
+[0m02:15:50.851455 [debug] [Thread-2 (]: Writing injected SQL for node "model.returns_returns.mart_return_rate"
+[0m02:15:50.851790 [debug] [Thread-1 (]: Began compiling node model.returns_returns.mart_returns_summary
+[0m02:15:50.853434 [debug] [Thread-1 (]: Writing injected SQL for node "model.returns_returns.mart_returns_summary"
+[0m02:15:50.853854 [debug] [Thread-1 (]: Began executing node model.returns_returns.mart_returns_summary
+[0m02:15:50.854121 [debug] [Thread-2 (]: Began executing node model.returns_returns.mart_return_rate
+[0m02:15:50.874019 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.mart_returns_summary"
+[0m02:15:50.874361 [debug] [Thread-1 (]: On model.returns_returns.mart_returns_summary: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.mart_returns_summary"} */
+SELECT version()
+[0m02:15:50.881466 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m02:15:50.882740 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.mart_return_rate"
+[0m02:15:50.883046 [debug] [Thread-2 (]: On model.returns_returns.mart_return_rate: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.mart_return_rate"} */
+SELECT version()
+[0m02:15:50.883375 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m02:15:50.899519 [debug] [Thread-1 (]: SQL status: OK in 0.018 seconds
+[0m02:15:50.918676 [debug] [Thread-2 (]: SQL status: OK in 0.035 seconds
+[0m02:15:50.923515 [debug] [Thread-1 (]: Writing runtime sql for node "model.returns_returns.mart_returns_summary"
+[0m02:15:50.924358 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.mart_returns_summary"
+[0m02:15:50.924749 [debug] [Thread-1 (]: On model.returns_returns.mart_returns_summary: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.mart_returns_summary"} */
+BEGIN
+[0m02:15:50.927359 [debug] [Thread-2 (]: Writing runtime sql for node "model.returns_returns.mart_return_rate"
+[0m02:15:50.927943 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.mart_return_rate"
+[0m02:15:50.928227 [debug] [Thread-2 (]: On model.returns_returns.mart_return_rate: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.mart_return_rate"} */
+BEGIN
+[0m02:15:51.006858 [debug] [Thread-1 (]: SQL status: OK in 0.081 seconds
+[0m02:15:51.012378 [debug] [Thread-2 (]: SQL status: OK in 0.084 seconds
+[0m02:15:51.013844 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.mart_returns_summary"
+[0m02:15:51.014758 [debug] [Thread-1 (]: On model.returns_returns.mart_returns_summary: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.mart_returns_summary"} */
+
+    
+
+    create  table
+      "lake"."returns_demo_marts"."mart_returns_summary__dbt_tmp"
+  
+    
+    as (
+      -- mart_returns_summary：退货聚合（无 refund_amount，用 quantity；region→shop_code）
+-- 粒度：style × return_date_dt × shop_code × reason
+-- 来源：int_return_joined（即 stg_return_report 明细 + is_do_good）
+-- 看板可在此基础上向上 roll up（按款号/日期/店铺/原因任意聚合）
+
+with src as (
+    select * from "lake"."returns_demo_intermediate"."int_return_joined"
+),
+
+agg as (
+    select
+        style,
+        return_date_dt,
+        shop_code,
+        reason,
+        count(*)                            as return_cnt,
+        coalesce(sum(quantity), 0)          as return_qty,
+        count(distinct order_id)            as return_order_cnt,
+        count(*) filter (where is_do_good = 'Y') as do_good_return_cnt,
+        count(*) filter (where is_do_good = 'N') as normal_return_cnt
+    from src
+    group by 1, 2, 3, 4
+)
+
+select * from agg
+    );
+    
+  
+[0m02:15:51.018161 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.mart_return_rate"
+[0m02:15:51.018873 [debug] [Thread-2 (]: On model.returns_returns.mart_return_rate: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.mart_return_rate"} */
+
+    
+
+    create  table
+      "lake"."returns_demo_marts"."mart_return_rate__dbt_tmp"
+  
+    
+    as (
+      -- mart_return_rate：退货率（订单口径）
+-- 粒度：style_code × purchases_date
+-- 分母 sales_qty：stg_day_sales.purchases_quantity（销售只在日销表）
+-- 分子 ret_qty：int_return_joined.quantity，按 deal_purchase_date 归到订单日
+-- 日销表 return_quantity 历史段大量为 null，退货量 / 退货率分子一律不用它
+
+with sales as (
+    select
+        style_code,
+        purchases_date,
+        sum(purchases_quantity) as sales_qty,
+        count(distinct sku)     as sku_cnt
+    from "lake"."returns_demo_staging"."stg_day_sales"
+    where coalesce(deleted, false) = false
+      and style_code is not null
+    group by 1, 2
+),
+
+returns as (
+    select
+        style as style_code,
+        deal_purchase_date as purchases_date,
+        coalesce(sum(quantity), 0) as ret_qty
+    from "lake"."returns_demo_intermediate"."int_return_joined"
+    where style is not null
+      and deal_purchase_date is not null
+    group by 1, 2
+),
+
+keys as (
+    select style_code, purchases_date from sales
+    union
+    select style_code, purchases_date from returns
+),
+
+joined as (
+    select
+        k.style_code,
+        k.purchases_date,
+        coalesce(s.sales_qty, 0) as sales_qty,
+        coalesce(r.ret_qty, 0)   as ret_qty,
+        coalesce(s.sku_cnt, 0)   as sku_cnt
+    from keys k
+    left join sales s
+        on k.style_code = s.style_code
+       and k.purchases_date = s.purchases_date
+    left join returns r
+        on k.style_code = r.style_code
+       and k.purchases_date = r.purchases_date
+)
+
+select
+    *,
+    case
+        when coalesce(sales_qty, 0) = 0 then null
+        else cast(ret_qty as double) / cast(sales_qty as double)
+    end as return_rate
+from joined
+    );
+    
+  
+[0m02:15:51.157532 [debug] [Thread-1 (]: SQL status: OK in 0.142 seconds
+[0m02:15:51.164238 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.mart_returns_summary"
+[0m02:15:51.164624 [debug] [Thread-1 (]: On model.returns_returns.mart_returns_summary: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.mart_returns_summary"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE database_name = 'lake'
+      AND schema_name = 'returns_demo_marts'
+      AND table_name = 'mart_returns_summary'
+  
+[0m02:15:51.176414 [debug] [Thread-1 (]: SQL status: OK in 0.011 seconds
+[0m02:15:51.183732 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.mart_returns_summary"
+[0m02:15:51.184048 [debug] [Thread-1 (]: On model.returns_returns.mart_returns_summary: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.mart_returns_summary"} */
+alter table "lake"."returns_demo_marts"."mart_returns_summary" rename to "mart_returns_summary__dbt_backup"
+[0m02:15:51.210414 [debug] [Thread-2 (]: SQL status: OK in 0.191 seconds
+[0m02:15:51.213525 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.mart_return_rate"
+[0m02:15:51.213856 [debug] [Thread-2 (]: On model.returns_returns.mart_return_rate: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.mart_return_rate"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE database_name = 'lake'
+      AND schema_name = 'returns_demo_marts'
+      AND table_name = 'mart_return_rate'
+  
+[0m02:15:51.224996 [debug] [Thread-2 (]: SQL status: OK in 0.011 seconds
+[0m02:15:51.229626 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.mart_return_rate"
+[0m02:15:51.229916 [debug] [Thread-2 (]: On model.returns_returns.mart_return_rate: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.mart_return_rate"} */
+alter table "lake"."returns_demo_marts"."mart_return_rate" rename to "mart_return_rate__dbt_backup"
+[0m02:15:51.244392 [debug] [Thread-1 (]: SQL status: OK in 0.060 seconds
+[0m02:15:51.248716 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.mart_returns_summary"
+[0m02:15:51.248986 [debug] [Thread-1 (]: On model.returns_returns.mart_returns_summary: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.mart_returns_summary"} */
+alter table "lake"."returns_demo_marts"."mart_returns_summary__dbt_tmp" rename to "mart_returns_summary"
+[0m02:15:51.291052 [debug] [Thread-2 (]: SQL status: OK in 0.061 seconds
+[0m02:15:51.295592 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.mart_return_rate"
+[0m02:15:51.295870 [debug] [Thread-2 (]: On model.returns_returns.mart_return_rate: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.mart_return_rate"} */
+alter table "lake"."returns_demo_marts"."mart_return_rate__dbt_tmp" rename to "mart_return_rate"
+[0m02:15:51.308276 [debug] [Thread-1 (]: SQL status: OK in 0.059 seconds
+[0m02:15:51.316843 [debug] [Thread-1 (]: On model.returns_returns.mart_returns_summary: COMMIT
+[0m02:15:51.317163 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.mart_returns_summary"
+[0m02:15:51.317407 [debug] [Thread-1 (]: On model.returns_returns.mart_returns_summary: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.mart_returns_summary"} */
+COMMIT
+[0m02:15:51.368078 [debug] [Thread-2 (]: SQL status: OK in 0.071 seconds
+[0m02:15:51.384917 [debug] [Thread-2 (]: On model.returns_returns.mart_return_rate: COMMIT
+[0m02:15:51.386280 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.mart_return_rate"
+[0m02:15:51.387532 [debug] [Thread-2 (]: On model.returns_returns.mart_return_rate: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.mart_return_rate"} */
+COMMIT
+[0m02:15:51.401804 [debug] [Thread-1 (]: SQL status: OK in 0.084 seconds
+[0m02:15:51.405120 [debug] [Thread-1 (]: Using limnos connection "model.returns_returns.mart_returns_summary"
+[0m02:15:51.405399 [debug] [Thread-1 (]: On model.returns_returns.mart_returns_summary: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.mart_returns_summary"} */
+
+      drop table if exists "lake"."returns_demo_marts"."mart_returns_summary__dbt_backup"
+    
+[0m02:15:51.495791 [debug] [Thread-1 (]: SQL status: OK in 0.090 seconds
+[0m02:15:51.499428 [debug] [Thread-1 (]: On model.returns_returns.mart_returns_summary: Close
+[0m02:15:51.502051 [info ] [Thread-1 (]: 17 of 17 OK created sql table model returns_demo_marts.mart_returns_summary .... [[32mOK[0m in 0.65s]
+[0m02:15:51.502607 [debug] [Thread-1 (]: Finished running node model.returns_returns.mart_returns_summary
+[0m02:15:51.549625 [debug] [Thread-2 (]: SQL status: OK in 0.161 seconds
+[0m02:15:51.552845 [debug] [Thread-2 (]: Using limnos connection "model.returns_returns.mart_return_rate"
+[0m02:15:51.553115 [debug] [Thread-2 (]: On model.returns_returns.mart_return_rate: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "node_id": "model.returns_returns.mart_return_rate"} */
+
+      drop table if exists "lake"."returns_demo_marts"."mart_return_rate__dbt_backup"
+    
+[0m02:15:51.643221 [debug] [Thread-2 (]: SQL status: OK in 0.090 seconds
+[0m02:15:51.646752 [debug] [Thread-2 (]: On model.returns_returns.mart_return_rate: Close
+[0m02:15:51.649177 [info ] [Thread-2 (]: 16 of 17 OK created sql table model returns_demo_marts.mart_return_rate ........ [[32mOK[0m in 0.80s]
+[0m02:15:51.649640 [debug] [Thread-2 (]: Finished running node model.returns_returns.mart_return_rate
+[0m02:15:51.651062 [debug] [MainThread]: Using limnos connection "master"
+[0m02:15:51.651470 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "master"} */
+BEGIN
+[0m02:15:51.651812 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m02:15:51.728329 [debug] [MainThread]: SQL status: OK in 0.076 seconds
+[0m02:15:51.730473 [debug] [MainThread]: On master: COMMIT
+[0m02:15:51.731034 [debug] [MainThread]: Using limnos connection "master"
+[0m02:15:51.731405 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "returns_returns", "target_name": "lake", "connection_name": "master"} */
+COMMIT
+[0m02:15:51.799710 [debug] [MainThread]: SQL status: OK in 0.068 seconds
+[0m02:15:51.802869 [debug] [MainThread]: On master: Close
+[0m02:15:51.805844 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m02:15:51.806400 [debug] [MainThread]: Connection 'list_lake_returns_demo_seeds' was properly closed.
+[0m02:15:51.806586 [debug] [MainThread]: Connection 'model.returns_returns.mart_returns_summary' was properly closed.
+[0m02:15:51.806742 [debug] [MainThread]: Connection 'model.returns_returns.mart_return_rate' was properly closed.
+[0m02:15:51.807003 [info ] [MainThread]: 
+[0m02:15:51.807293 [info ] [MainThread]: Finished running 1 seed, 2 table models, 8 data tests, 6 view models in 0 hours 0 minutes and 5.47 seconds (5.47s).
+[0m02:15:51.809398 [debug] [MainThread]: Command end result
+[0m02:15:51.835962 [debug] [MainThread]: Wrote artifact WritableManifest to /demo/target/manifest.json
+[0m02:15:51.837522 [debug] [MainThread]: Wrote artifact SemanticManifest to /demo/target/semantic_manifest.json
+[0m02:15:51.838922 [debug] [MainThread]: Wrote artifact OsiDocument to /demo/target/osi_document.json
+[0m02:15:51.844199 [debug] [MainThread]: Wrote artifact RunExecutionResult to /demo/target/run_results.json
+[0m02:15:51.844495 [info ] [MainThread]: 
+[0m02:15:51.844745 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m02:15:51.844953 [info ] [MainThread]: 
+[0m02:15:51.845175 [info ] [MainThread]: Done. PASS=17 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=17
+[0m02:15:51.846498 [debug] [MainThread]: Resource report: {"command_name": "build", "command_success": true, "command_wall_clock_time": 6.3835588, "process_in_blocks": "0", "process_kernel_time": 0.706054, "process_mem_max_rss": "250896", "process_out_blocks": "0", "process_user_time": 3.628222}
+[0m02:15:51.846971 [debug] [MainThread]: Command `dbt build` succeeded at 02:15:51.846892 after 6.38 seconds
+[0m02:15:51.847295 [debug] [MainThread]: Flushing usage events

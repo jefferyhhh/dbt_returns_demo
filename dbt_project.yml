@@ -1,0 +1,39 @@
+# dbt-duckdb 工程配置
+# 详见 https://github.com/duckdb/dbt-duckdb
+
+name: 'returns_returns'
+version: '1.0.0'
+config-version: 2
+
+profile: 'returns_returns'
+
+# 模型按层分目录，物化策略不同
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+analysis-paths: ["analyses"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+target-path: "target"
+clean-targets:
+  - "target"
+  - "dbt_packages"
+  - "logs"
+
+models:
+  returns_returns:
+    staging:
+      +materialized: view
+      +schema: staging
+    intermediate:
+      +materialized: view
+      +schema: intermediate
+    marts:
+      +materialized: table
+      +schema: marts
+
+seeds:
+  returns_returns:
+    +schema: seeds
+    +quote_columns: false

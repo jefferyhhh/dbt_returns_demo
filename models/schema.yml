@@ -1,0 +1,84 @@
+version: 2
+
+models:
+  - name: stg_return_report
+    description: "退货明细标准化，已去重，含 style（款号）/color/size/three_class 派生字段，return_date_dt 优先 deal_return_date"
+    columns:
+      - name: src_id
+        description: "源表 id，与 src_table 组合唯一"
+      - name: order_id
+        tests: [not_null]
+      - name: sku
+        tests: [not_null]
+      - name: style
+        description: "款号，来自 sku_dim 命中或 sku 解析兜底（丢最后两段=尺寸+颜色）"
+      - name: return_date_dt
+        description: "退货日期，优先 deal_return_date，回退 return_date_str 解析"
+  - name: stg_day_sales
+    description: "日销 by sku 标准化，已去重，style_code 作为款号"
+    columns:
+      - name: sku
+        tests: [not_null]
+      - name: purchases_date
+        tests: [not_null]
+      - name: style_code
+        description: "款号，COALESCE(NULLIF(TRIM(alter_style_code),''), style_code)"
+  - name: stg_sku_dim
+    description: "sku 维度表，一行一 sku，从 day_sales_count 取最新一条派生"
+    columns:
+      - name: sku
+        tests: [not_null, unique]
+  - name: stg_style_class
+    description: "款号维度，style_code → is_do_good（Y/N），来自 biz_style_class 去重"
+    columns:
+      - name: style_code
+        tests: [not_null, unique]
+  - name: stg_style_revision
+    description: "款式改版记录，人工维护的 seed（seeds/style_revision.csv），不入数据库"
+    columns:
+      - name: style_code
+        description: "款号，关联 stg_return_report.style / stg_day_sales.style_code"
+      - name: revision_date
+        description: "改版日期"
+      - name: revision_action
+        description: "改版说明（动作与描述合并，自由文本）"
+
+  - name: int_return_joined
+    description: "退货明细宽表，一行一退货明细，附 is_do_good（来自 stg_style_class）。改版 ASOF 暂不做（方案 A）"
+    columns:
+      - name: src_id
+        description: "源表 id，与 src_table 组合唯一"
+      - name: style
+        description: "款号，供看板按款号过滤与系列对比"
+      - name: is_do_good
+        description: "款号是否 do_good（Y/N），来自 stg_style_class"
+
+  - name: mart_returns_summary
+    description: "退货聚合，粒度 style × return_date_dt × shop_code × reason，指标 return_qty/return_cnt。来源 return_report 明细（无 refund_amount）"
+    columns:
+      - name: style
+        description: "款号"
+      - name: return_date_dt
+        description: "退货日期"
+      - name: shop_code
+        description: "店铺"
+      - name: reason
+        description: "退货原因"
+      - name: return_qty
+        description: "退货件数（sum quantity）"
+      - name: return_cnt
+        description: "退货明细行数"
+
+  - name: mart_return_rate
+    description: "退货率，粒度 style_code × purchases_date。sales_qty 来自日销 purchases_quantity；ret_qty 来自退货明细 quantity，按 deal_purchase_date。不用日销 return_quantity"
+    columns:
+      - name: style_code
+        description: "款号"
+      - name: purchases_date
+        description: "订单日期"
+      - name: sales_qty
+        description: "销售件数（sum purchases_quantity）"
+      - name: ret_qty
+        description: "退货件数（int_return_joined.quantity，按订单日）"
+      - name: return_rate
+        description: "退货率 = ret_qty / sales_qty，sales_qty=0 时为 null"

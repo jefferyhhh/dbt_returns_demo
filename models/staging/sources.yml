@@ -1,0 +1,15 @@
+version: 2
+
+sources:
+  - name: raw
+    description: "演示用样例源表，放在 lake.raw_returns_demo（原项目 schema 为 raw）"
+    schema: raw_returns_demo
+    tables:
+      - name: return_report
+        description: "退货明细样例"
+      - name: day_sales_count
+        description: "日销 by sku 样例"
+      - name: sku_dim
+        description: "sku 维度样例"
+      - name: style_class
+        description: "款号维度样例"
